@@ -1,0 +1,6 @@
+tag_sky,n,recall,iou_medio
+cirros/altostratus,18,0.16666666666666666,0.1424165752495005
+limpo,18,1.0,0.7095384444902245
+parcialmente nublado (cúmulos baixos),32,0.125,0.08137546356748063
+parcialmente nublado (cúmulos),60,0.7166666666666667,0.5063376795877971
+parcialmente nublado (nuvens estratiformes),18,0.05555555555555555,0.032628661682019194

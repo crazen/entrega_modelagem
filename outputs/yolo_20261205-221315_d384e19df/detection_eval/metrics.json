@@ -1,0 +1,505 @@
+{
+  "run_id": "yolo_20261205-221315_d384e19df",
+  "data_version": "d384e19df",
+  "ultralytics_val": {
+    "mAP50": 0.3365483580948342,
+    "mAP50_95": 0.13245754042260438,
+    "precision": 0.404833380329422,
+    "recall": 0.3511450381679389
+  },
+  "ultralytics_test": {
+    "mAP50": 0.39772428028785195,
+    "mAP50_95": 0.1551708682265944,
+    "precision": 0.7027563126217974,
+    "recall": 0.3631578947368421
+  },
+  "val": {
+    "n_images": 210,
+    "n_gt_boxes": 131,
+    "AP50": 0.3308698992469903,
+    "conf_0.25": {
+      "tp": 43,
+      "fp": 52,
+      "fn": 88,
+      "precision": 0.45263157894736844,
+      "recall": 0.3282442748091603,
+      "f1": 0.3805309734513274
+    },
+    "conf_val_bestF1_0.387": {
+      "tp": 37,
+      "fp": 17,
+      "fn": 94,
+      "precision": 0.6851851851851852,
+      "recall": 0.2824427480916031,
+      "f1": 0.4
+    },
+    "by_domain": {
+      "Pyro-SDIS": {
+        "n_images": 90,
+        "n_gt_boxes": 77,
+        "AP50": 0.26405822125097356,
+        "conf_0.25": {
+          "tp": 21,
+          "fp": 24,
+          "fn": 56,
+          "precision": 0.4666666666666667,
+          "recall": 0.2727272727272727,
+          "f1": 0.3442622950819672
+        },
+        "conf_val_bestF1_0.387": {
+          "tp": 17,
+          "fp": 8,
+          "fn": 60,
+          "precision": 0.68,
+          "recall": 0.22077922077922077,
+          "f1": 0.33333333333333337
+        }
+      },
+      "vídeo:site_69bravo": {
+        "n_images": 40,
+        "n_gt_boxes": 18,
+        "AP50": 0.0738869318570347,
+        "conf_0.25": {
+          "tp": 1,
+          "fp": 6,
+          "fn": 17,
+          "precision": 0.14285714285714285,
+          "recall": 0.05555555555555555,
+          "f1": 0.08
+        },
+        "conf_val_bestF1_0.387": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 18,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "vídeo:site_bh": {
+        "n_images": 80,
+        "n_gt_boxes": 36,
+        "AP50": 0.5936040685499184,
+        "conf_0.25": {
+          "tp": 21,
+          "fp": 22,
+          "fn": 15,
+          "precision": 0.4883720930232558,
+          "recall": 0.5833333333333334,
+          "f1": 0.5316455696202531
+        },
+        "conf_val_bestF1_0.387": {
+          "tp": 20,
+          "fp": 8,
+          "fn": 16,
+          "precision": 0.7142857142857143,
+          "recall": 0.5555555555555556,
+          "f1": 0.6250000000000001
+        }
+      }
+    }
+  },
+  "test": {
+    "n_images": 308,
+    "n_gt_boxes": 190,
+    "AP50": 0.40552752146481713,
+    "conf_0.25": {
+      "tp": 78,
+      "fp": 90,
+      "fn": 112,
+      "precision": 0.4642857142857143,
+      "recall": 0.4105263157894737,
+      "f1": 0.43575418994413406
+    },
+    "conf_val_bestF1_0.387": {
+      "tp": 72,
+      "fp": 34,
+      "fn": 118,
+      "precision": 0.6792452830188679,
+      "recall": 0.37894736842105264,
+      "f1": 0.48648648648648657
+    },
+    "by_domain": {
+      "Pyro-SDIS": {
+        "n_images": 89,
+        "n_gt_boxes": 98,
+        "AP50": 0.2943995034871162,
+        "conf_0.25": {
+          "tp": 31,
+          "fp": 50,
+          "fn": 67,
+          "precision": 0.38271604938271603,
+          "recall": 0.3163265306122449,
+          "f1": 0.3463687150837989
+        },
+        "conf_val_bestF1_0.387": {
+          "tp": 28,
+          "fp": 21,
+          "fn": 70,
+          "precision": 0.5714285714285714,
+          "recall": 0.2857142857142857,
+          "f1": 0.38095238095238093
+        }
+      },
+      "vídeo:valley2020": {
+        "n_images": 219,
+        "n_gt_boxes": 92,
+        "AP50": 0.5288423514575262,
+        "conf_0.25": {
+          "tp": 47,
+          "fp": 40,
+          "fn": 45,
+          "precision": 0.5402298850574713,
+          "recall": 0.5108695652173914,
+          "f1": 0.5251396648044694
+        },
+        "conf_val_bestF1_0.387": {
+          "tp": 44,
+          "fp": 13,
+          "fn": 48,
+          "precision": 0.7719298245614035,
+          "recall": 0.4782608695652174,
+          "f1": 0.5906040268456375
+        }
+      }
+    }
+  },
+  "threshold_default": 0.25,
+  "threshold_val_bestF1": 0.387,
+  "negatives": {
+    "val": {
+      "n_images": 83,
+      "images_with_false_detection": 11,
+      "by_domain": {
+        "Pyro-SDIS": {
+          "n_images": 17,
+          "images_with_false_detection": 5
+        },
+        "vídeo:site_69bravo": {
+          "n_images": 22,
+          "images_with_false_detection": 1
+        },
+        "vídeo:site_bh": {
+          "n_images": 44,
+          "images_with_false_detection": 5
+        }
+      }
+    },
+    "test": {
+      "n_images": 135,
+      "images_with_false_detection": 8,
+      "by_domain": {
+        "Pyro-SDIS": {
+          "n_images": 8,
+          "images_with_false_detection": 0
+        },
+        "vídeo:valley2020": {
+          "n_images": 127,
+          "images_with_false_detection": 8
+        }
+      }
+    }
+  },
+  "conditions": {
+    "brightness": [
+      {
+        "bin": "(0.289, 0.415]",
+        "n": 107,
+        "recall": 0.4672897196261682,
+        "iou_medio": 0.3337551977699876
+      },
+      {
+        "bin": "(0.415, 0.439]",
+        "n": 107,
+        "recall": 0.34579439252336447,
+        "iou_medio": 0.2370324466379491
+      },
+      {
+        "bin": "(0.439, 0.54]",
+        "n": 107,
+        "recall": 0.3177570093457944,
+        "iou_medio": 0.22739158008918922
+      }
+    ],
+    "contrast": [
+      {
+        "bin": "(0.138, 0.223]",
+        "n": 107,
+        "recall": 0.38317757009345793,
+        "iou_medio": 0.26183987301304357
+      },
+      {
+        "bin": "(0.223, 0.274]",
+        "n": 107,
+        "recall": 0.32710280373831774,
+        "iou_medio": 0.24703956385562556
+      },
+      {
+        "bin": "(0.274, 0.337]",
+        "n": 107,
+        "recall": 0.4205607476635514,
+        "iou_medio": 0.2892997876284568
+      }
+    ],
+    "plume_bg_contrast": [
+      {
+        "bin": "(-0.0009425, 0.0313]",
+        "n": 107,
+        "recall": 0.2897196261682243,
+        "iou_medio": 0.20896154667649092
+      },
+      {
+        "bin": "(0.0313, 0.0605]",
+        "n": 107,
+        "recall": 0.37383177570093457,
+        "iou_medio": 0.256563317475947
+      },
+      {
+        "bin": "(0.0605, 0.224]",
+        "n": 107,
+        "recall": 0.4672897196261682,
+        "iou_medio": 0.332654360344688
+      }
+    ],
+    "box_rel_area": [
+      {
+        "bin": "(-0.0009414, 0.000757]",
+        "n": 107,
+        "recall": 0.27102803738317754,
+        "iou_medio": 0.17773571765864268
+      },
+      {
+        "bin": "(0.000757, 0.00881]",
+        "n": 110,
+        "recall": 0.37272727272727274,
+        "iou_medio": 0.276215104853217
+      },
+      {
+        "bin": "(0.00881, 0.321]",
+        "n": 104,
+        "recall": 0.49038461538461536,
+        "iou_medio": 0.3461903240179215
+      }
+    ],
+    "tag_fonte": [
+      {
+        "bin": "Pyro-SDIS",
+        "n": 175,
+        "recall": 0.29714285714285715,
+        "iou_medio": 0.2085622579781364
+      },
+      {
+        "bin": "vídeo:site_69bravo",
+        "n": 18,
+        "recall": 0.05555555555555555,
+        "iou_medio": 0.032628661682019194
+      },
+      {
+        "bin": "vídeo:site_bh",
+        "n": 36,
+        "recall": 0.5833333333333334,
+        "iou_medio": 0.42597750986986255
+      },
+      {
+        "bin": "vídeo:valley2020",
+        "n": 92,
+        "recall": 0.5108695652173914,
+        "iou_medio": 0.35852473488507836
+      }
+    ],
+    "tag_illumination": [
+      {
+        "bin": "manhã",
+        "n": 18,
+        "recall": 0.05555555555555555,
+        "iou_medio": 0.032628661682019194
+      },
+      {
+        "bin": "sol de tarde",
+        "n": 30,
+        "recall": 0.7,
+        "iou_medio": 0.4891586324696154
+      },
+      {
+        "bin": "sol de tarde, contraluz parcial (olhando para oeste)",
+        "n": 32,
+        "recall": 0.125,
+        "iou_medio": 0.08137546356748063
+      },
+      {
+        "bin": "sol de tarde, luz lateral",
+        "n": 30,
+        "recall": 0.7333333333333333,
+        "iou_medio": 0.5235167267059788
+      },
+      {
+        "bin": "tarde",
+        "n": 18,
+        "recall": 1.0,
+        "iou_medio": 0.7095384444902245
+      },
+      {
+        "bin": "tarde, céu velado",
+        "n": 18,
+        "recall": 0.16666666666666666,
+        "iou_medio": 0.1424165752495005
+      }
+    ],
+    "tag_sky": [
+      {
+        "bin": "cirros/altostratus",
+        "n": 18,
+        "recall": 0.16666666666666666,
+        "iou_medio": 0.1424165752495005
+      },
+      {
+        "bin": "limpo",
+        "n": 18,
+        "recall": 1.0,
+        "iou_medio": 0.7095384444902245
+      },
+      {
+        "bin": "parcialmente nublado (cúmulos baixos)",
+        "n": 32,
+        "recall": 0.125,
+        "iou_medio": 0.08137546356748063
+      },
+      {
+        "bin": "parcialmente nublado (cúmulos)",
+        "n": 60,
+        "recall": 0.7166666666666667,
+        "iou_medio": 0.5063376795877971
+      },
+      {
+        "bin": "parcialmente nublado (nuvens estratiformes)",
+        "n": 18,
+        "recall": 0.05555555555555555,
+        "iou_medio": 0.032628661682019194
+      }
+    ],
+    "tag_background": [
+      {
+        "bin": "céu",
+        "n": 32,
+        "recall": 0.125,
+        "iou_medio": 0.08137546356748063
+      },
+      {
+        "bin": "céu atrás da serra",
+        "n": 18,
+        "recall": 1.0,
+        "iou_medio": 0.7095384444902245
+      },
+      {
+        "bin": "céu e montanhas",
+        "n": 60,
+        "recall": 0.7166666666666667,
+        "iou_medio": 0.5063376795877971
+      },
+      {
+        "bin": "céu e serra",
+        "n": 18,
+        "recall": 0.05555555555555555,
+        "iou_medio": 0.032628661682019194
+      },
+      {
+        "bin": "céu e vale",
+        "n": 18,
+        "recall": 0.16666666666666666,
+        "iou_medio": 0.1424165752495005
+      }
+    ],
+    "tag_plume_color": [
+      {
+        "bin": "branca",
+        "n": 18,
+        "recall": 0.16666666666666666,
+        "iou_medio": 0.1424165752495005
+      },
+      {
+        "bin": "branca (pirocúmulo)",
+        "n": 18,
+        "recall": 1.0,
+        "iou_medio": 0.7095384444902245
+      },
+      {
+        "bin": "cinza a branca (pirocúmulo no topo)",
+        "n": 30,
+        "recall": 0.7333333333333333,
+        "iou_medio": 0.5235167267059788
+      },
+      {
+        "bin": "cinza escura",
+        "n": 30,
+        "recall": 0.7,
+        "iou_medio": 0.4891586324696154
+      },
+      {
+        "bin": "cinza escura na base, branca no topo",
+        "n": 32,
+        "recall": 0.125,
+        "iou_medio": 0.08137546356748063
+      },
+      {
+        "bin": "marrom a cinza",
+        "n": 18,
+        "recall": 0.05555555555555555,
+        "iou_medio": 0.032628661682019194
+      }
+    ],
+    "tag_tripod": [
+      {
+        "bin": true,
+        "n": 146,
+        "recall": 0.4726027397260274,
+        "iou_medio": 0.3349779580480726
+      }
+    ],
+    "tag_distance": [
+      {
+        "bin": "dezenas de km",
+        "n": 18,
+        "recall": 1.0,
+        "iou_medio": 0.7095384444902245
+      },
+      {
+        "bin": "não estimada",
+        "n": 18,
+        "recall": 0.05555555555555555,
+        "iou_medio": 0.032628661682019194
+      },
+      {
+        "bin": "~10 km",
+        "n": 30,
+        "recall": 0.7,
+        "iou_medio": 0.4891586324696154
+      },
+      {
+        "bin": "~11 km",
+        "n": 32,
+        "recall": 0.125,
+        "iou_medio": 0.08137546356748063
+      },
+      {
+        "bin": "~24 km",
+        "n": 30,
+        "recall": 0.7333333333333333,
+        "iou_medio": 0.5235167267059788
+      },
+      {
+        "bin": "~5-10 km",
+        "n": 18,
+        "recall": 0.16666666666666666,
+        "iou_medio": 0.1424165752495005
+      }
+    ],
+    "tag_zoom": [
+      {
+        "bin": "fixo (grande-angular ~90°)",
+        "n": 92,
+        "recall": 0.5108695652173914,
+        "iou_medio": 0.35852473488507836
+      }
+    ]
+  }
+}

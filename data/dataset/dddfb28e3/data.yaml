@@ -1,0 +1,6 @@
+path: C:/Users/PICHAU/Desktop/projects/modelagem/modelagem/data/dataset/dddfb28e3
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: pluma

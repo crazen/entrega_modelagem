@@ -1,0 +1,93 @@
+{
+  "product": [
+    "reanalysis-era5-single-levels",
+    "reanalysis-era5-pressure-levels"
+  ],
+  "variables": [
+    "10m_u_component_of_wind",
+    "10m_v_component_of_wind",
+    "100m_u_component_of_wind",
+    "100m_v_component_of_wind",
+    "2m_temperature",
+    "2m_dewpoint_temperature",
+    "total_precipitation",
+    "surface_pressure",
+    "u",
+    "v",
+    "t"
+  ],
+  "pressure_levels_hPa": [
+    1000,
+    925,
+    850,
+    700,
+    500
+  ],
+  "spatial_resolution": "0.25° x 0.25° (~28 km)",
+  "temporal_resolution": "1 h",
+  "area_NWSE": [
+    33.265615,
+    -117.192705,
+    32.265615,
+    -116.192705
+  ],
+  "files": [
+    "era5_single_valley_lp_n_0.nc",
+    "era5_single_valley_lp_n_1.nc",
+    "era5_pl_valley_lp_n.nc"
+  ],
+  "nearest_grid_cell": [
+    32.75,
+    -116.75
+  ],
+  "source": "cds",
+  "video_id": "valley_lp_n",
+  "point": {
+    "lat": 32.765615,
+    "lon": -116.692705,
+    "uncertainty_m": 1000.0,
+    "reference": "fonte da pluma"
+  },
+  "distance_point_to_grid_cell_m": 5632.042089344812,
+  "period_utc": [
+    "2020-09-05T18:00:00Z",
+    "2020-09-06T00:00:00Z"
+  ],
+  "n_frames": 73,
+  "spatial_method": "bilinear",
+  "temporal_method": "interpolação linear no tempo das componentes u, v e escalares",
+  "units": {
+    "u10": "m/s",
+    "v10": "m/s",
+    "u100": "m/s",
+    "v100": "m/s",
+    "t2m_C": "°C",
+    "d2m_C": "°C",
+    "tp_mm": "mm/h",
+    "sp_hPa": "hPa",
+    "u_1000": "m/s",
+    "v_1000": "m/s",
+    "t_1000_C": "°C",
+    "u_925": "m/s",
+    "v_925": "m/s",
+    "t_925_C": "°C",
+    "u_850": "m/s",
+    "v_850": "m/s",
+    "t_850_C": "°C",
+    "u_700": "m/s",
+    "v_700": "m/s",
+    "t_700_C": "°C",
+    "u_500": "m/s",
+    "v_500": "m/s",
+    "t_500_C": "°C",
+    "rh_pct": "%",
+    "ws10": "m/s",
+    "wdir10_from_deg": "° (de onde sopra, 0=N)"
+  },
+  "levels_below_ground_hPa": [
+    1000
+  ],
+  "conventions": "u>0 para Leste, v>0 para Norte (direção PARA onde o vento sopra); wdir10_from_deg = direção meteorológica DE onde sopra",
+  "retrieved_utc": "2026-12-05T23:10:49Z",
+  "caveat": "ERA5 representa a média em células de ~28 km e 1 h; não descreve o microambiente local."
+}

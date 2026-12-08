@@ -1,0 +1,170 @@
+revisor: Claude (assistente de IA), a pedido do autor
+criterio: 'todas as máscaras da cadeia operacional (detector v3); mesmo critério da
+  revisão anterior: rejeitar o que não é pluma (névoa, cúmulos, cúpula da torre, texto),
+  aceitar plumas mesmo parciais, refazer quando falta a coluna.'
+decisoes:
+- seg_id: valley_lp_n_f000015_d1
+  status: rejected
+  nota: 'falso positivo antes da ignição: névoa sobre a serra'
+- seg_id: valley_lp_n_f000021_d1
+  status: rejected
+  nota: 'falso positivo antes da ignição: névoa sobre a serra'
+- seg_id: valley_lp_n_f000032_d1
+  status: rejected
+  nota: 'falso positivo antes da ignição: névoa sobre a serra'
+- seg_id: valley_lp_n_f000050_d1
+  status: revised
+  pos:
+  - - 1130
+    - 400
+  - - 1071
+    - 362
+  nota: máscara cobria só a fumaça rala; ponto positivo também na coluna escura da
+    base
+- seg_id: valley_lp_n_f000051_d1
+  status: accepted
+- seg_id: valley_lp_n_f000052_d1
+  status: accepted
+- seg_id: valley_lp_n_f000053_d1
+  status: accepted
+- seg_id: valley_lp_n_f000054_d1
+  status: accepted
+- seg_id: valley_lp_n_f000055_d1
+  status: accepted
+- seg_id: valley_lp_n_f000056_d1
+  status: accepted
+- seg_id: valley_lp_n_f000057_d1
+  status: accepted
+- seg_id: valley_lp_n_f000058_d1
+  status: accepted
+- seg_id: valley_lp_n_f000059_d1
+  status: accepted
+- seg_id: valley_lp_n_f000060_d1
+  status: accepted
+- seg_id: valley_lp_n_f000061_d1
+  status: accepted
+- seg_id: valley_lp_n_f000062_d1
+  status: accepted
+- seg_id: valley_lp_n_f000063_d1
+  status: accepted
+- seg_id: valley_lp_n_f000064_d1
+  status: accepted
+- seg_id: valley_lp_n_f000065_d1
+  status: accepted
+- seg_id: valley_lp_n_f000066_d1
+  status: accepted
+- seg_id: valley_lp_n_f000067_d1
+  status: accepted
+- seg_id: valley_lp_n_f000068_d1
+  status: accepted
+- seg_id: valley_lp_n_f000069_d1
+  status: accepted
+- seg_id: valley_lp_n_f000070_d1
+  status: accepted
+- seg_id: valley_lp_n_f000071_d1
+  status: accepted
+- seg_id: valley_lp_n_f000072_d1
+  status: accepted
+- seg_id: valley_pi_w_f000054_d1
+  status: rejected
+  nota: máscara dominada pela faixa de cúmulos (ou céu), não pela pluma
+- seg_id: valley_pi_w_f000055_d1
+  status: accepted
+  nota: é pluma, mas inclui parte dos cúmulos vizinhos
+- seg_id: valley_pi_w_f000056_d1
+  status: accepted
+- seg_id: valley_pi_w_f000057_d1
+  status: rejected
+  nota: máscara dominada pela faixa de cúmulos (ou céu), não pela pluma
+- seg_id: valley_pi_w_f000058_d1
+  status: rejected
+  nota: máscara dominada pela faixa de cúmulos (ou céu), não pela pluma
+- seg_id: valley_pi_w_f000059_d1
+  status: accepted
+- seg_id: valley_pi_w_f000060_d1
+  status: accepted
+- seg_id: valley_pi_w_f000061_d1
+  status: accepted
+- seg_id: valley_pi_w_f000062_d1
+  status: rejected
+  nota: máscara dominada pela faixa de cúmulos (ou céu), não pela pluma
+- seg_id: valley_pi_w_f000063_d1
+  status: accepted
+  nota: é pluma, mas inclui parte dos cúmulos vizinhos
+- seg_id: valley_pi_w_f000064_d1
+  status: accepted
+  nota: é pluma, mas inclui parte dos cúmulos vizinhos
+- seg_id: valley_pi_w_f000067_d1
+  status: rejected
+  nota: máscara dominada pela faixa de cúmulos (ou céu), não pela pluma
+- seg_id: valley_pi_w_f000068_d1
+  status: rejected
+  nota: máscara dominada pela faixa de cúmulos (ou céu), não pela pluma
+- seg_id: valley_sm_e_f000021_d1
+  status: rejected
+  nota: 'falso positivo: cúpula branca da torre'
+- seg_id: valley_sm_e_f000023_d1
+  status: rejected
+  nota: 'falso positivo: cúpula branca da torre'
+- seg_id: valley_sm_e_f000029_d1
+  status: rejected
+  nota: 'falso positivo: texto de data/hora gravado na imagem'
+- seg_id: valley_sm_e_f000034_d1
+  status: rejected
+  nota: 'falso positivo: cúpula branca da torre'
+- seg_id: valley_sm_e_f000036_d1
+  status: rejected
+  nota: 'falso positivo: cúpula branca da torre'
+- seg_id: valley_sm_e_f000042_d1
+  status: rejected
+  nota: 'falso positivo: cúpula branca da torre'
+- seg_id: valley_sm_e_f000043_d1
+  status: rejected
+  nota: 'falso positivo: cúpula branca da torre'
+- seg_id: valley_sm_e_f000047_d1
+  status: rejected
+  nota: falso positivo na borda superior (céu), não é pluma
+- seg_id: valley_sm_e_f000049_d1
+  status: accepted
+- seg_id: valley_sm_e_f000050_d1
+  status: accepted
+- seg_id: valley_sm_e_f000051_d1
+  status: accepted
+- seg_id: valley_sm_e_f000052_d1
+  status: accepted
+- seg_id: valley_sm_e_f000053_d1
+  status: accepted
+- seg_id: valley_sm_e_f000054_d1
+  status: accepted
+- seg_id: valley_sm_e_f000055_d1
+  status: accepted
+- seg_id: valley_sm_e_f000056_d1
+  status: accepted
+- seg_id: valley_sm_e_f000057_d1
+  status: accepted
+- seg_id: valley_sm_e_f000058_d1
+  status: accepted
+- seg_id: valley_sm_e_f000059_d1
+  status: accepted
+- seg_id: valley_sm_e_f000060_d1
+  status: accepted
+- seg_id: valley_sm_e_f000061_d1
+  status: accepted
+- seg_id: valley_sm_e_f000062_d1
+  status: accepted
+- seg_id: valley_sm_e_f000063_d1
+  status: accepted
+- seg_id: valley_sm_e_f000064_d1
+  status: accepted
+- seg_id: valley_sm_e_f000065_d1
+  status: accepted
+- seg_id: valley_sm_e_f000066_d1
+  status: accepted
+- seg_id: valley_sm_e_f000067_d1
+  status: accepted
+- seg_id: valley_sm_e_f000068_d1
+  status: accepted
+- seg_id: valley_sm_e_f000069_d1
+  status: accepted
+- seg_id: valley_sm_e_f000070_d1
+  status: accepted

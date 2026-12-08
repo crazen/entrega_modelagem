@@ -1,0 +1,9 @@
+{
+  "model": "pyronear/yolo11s_rapid-raccoon_v8.1.0",
+  "url": "https://huggingface.co/pyronear/yolo11s_rapid-raccoon_v8.1.0/resolve/main/best.pt",
+  "license": "AGPL-3.0",
+  "sha256": "01bb40dabd1f994ac220cd8f779ee7f8aa0bae88d2b7410916788a76bdc89bbb",
+  "use": "apenas pré-anotação (sugestões revisadas por humano)",
+  "warning": "pode ter sido treinado com imagens HPWREN/FIgLib: não usar como detector avaliado.",
+  "retrieved_utc": "2026-12-06T00:50:45Z"
+}

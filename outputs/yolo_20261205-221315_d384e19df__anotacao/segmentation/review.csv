@@ -1,0 +1,50 @@
+seg_id,status,n_pos,n_neg,iou_auto_vs_final,mask_path_final,time_utc,reviewer,note
+valley_lp_n_f000045_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_lp_n_f000045_d1.png,2026-12-05T19:52:32Z,"Claude (assistente de IA), a pedido do autor; pendente de conferência do autor",
+valley_lp_n_f000047_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_lp_n_f000047_d1.png,2026-12-05T19:52:32Z,"Claude (assistente de IA), a pedido do autor; pendente de conferência do autor",
+valley_lp_n_f000051_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_lp_n_f000051_d1.png,2026-12-05T19:52:35Z,"Claude (assistente de IA), a pedido do autor; pendente de conferência do autor",
+valley_sm_e_f000041_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_sm_e_f000041_d1.png,2026-12-05T19:52:35Z,"Claude (assistente de IA), a pedido do autor; pendente de conferência do autor",
+valley_sm_e_f000044_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_sm_e_f000044_d1.png,2026-12-05T19:52:35Z,"Claude (assistente de IA), a pedido do autor; pendente de conferência do autor",
+valley_sm_e_f000047_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_sm_e_f000047_d1.png,2026-12-05T19:52:35Z,"Claude (assistente de IA), a pedido do autor; pendente de conferência do autor",
+valley_sm_e_f000050_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_sm_e_f000050_d1.png,2026-12-05T19:52:35Z,"Claude (assistente de IA), a pedido do autor; pendente de conferência do autor",
+valley_sm_e_f000053_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_sm_e_f000053_d1.png,2026-12-05T19:52:35Z,"Claude (assistente de IA), a pedido do autor; pendente de conferência do autor",
+valley_sm_e_f000056_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_sm_e_f000056_d1.png,2026-12-05T19:52:35Z,"Claude (assistente de IA), a pedido do autor; pendente de conferência do autor",
+valley_sm_e_f000059_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_sm_e_f000059_d1.png,2026-12-05T19:52:35Z,"Claude (assistente de IA), a pedido do autor; pendente de conferência do autor",
+valley_sm_e_f000062_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_sm_e_f000062_d1.png,2026-12-05T19:52:35Z,"Claude (assistente de IA), a pedido do autor; pendente de conferência do autor",
+valley_sm_e_f000065_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_sm_e_f000065_d1.png,2026-12-05T19:52:35Z,"Claude (assistente de IA), a pedido do autor; pendente de conferência do autor",
+valley_lp_n_f000043_d1,rejected,0,0,,,2026-12-06T00:17:17Z,,
+valley_lp_n_f000046_d1,rejected,0,0,,,2026-12-06T00:17:18Z,,
+valley_lp_n_f000049_d1,rejected,0,0,,,2026-12-06T00:17:19Z,,
+valley_lp_n_f000052_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_lp_n_f000052_d1.png,2026-12-06T00:17:27Z,,
+valley_lp_n_f000055_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_lp_n_f000055_d1.png,2026-12-06T00:17:29Z,,
+valley_lp_n_f000058_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_lp_n_f000058_d1.png,2026-12-06T00:17:30Z,,
+valley_lp_n_f000061_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_lp_n_f000061_d1.png,2026-12-06T00:17:33Z,,
+valley_lp_n_f000064_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_lp_n_f000064_d1.png,2026-12-06T00:17:40Z,,
+valley_lp_n_f000067_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_lp_n_f000067_d1.png,2026-12-06T00:17:41Z,,
+valley_lp_n_f000070_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_lp_n_f000070_d1.png,2026-12-06T00:17:42Z,,
+valley_pi_w_f000046_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_pi_w_f000046_d1.png,2026-12-06T00:17:47Z,,
+valley_pi_w_f000049_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_pi_w_f000049_d1.png,2026-12-06T00:17:48Z,,
+valley_pi_w_f000052_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_pi_w_f000052_d1.png,2026-12-06T00:17:49Z,,
+valley_pi_w_f000055_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_pi_w_f000055_d1.png,2026-12-06T00:17:50Z,,
+valley_pi_w_f000058_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_pi_w_f000058_d1.png,2026-12-06T00:17:51Z,,
+valley_pi_w_f000061_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_pi_w_f000061_d1.png,2026-12-06T00:17:53Z,,
+valley_pi_w_f000064_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_pi_w_f000064_d1.png,2026-12-06T00:17:54Z,,
+valley_pi_w_f000067_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_pi_w_f000067_d1.png,2026-12-06T00:17:58Z,,
+valley_pi_w_f000070_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_pi_w_f000070_d1.png,2026-12-06T00:18:03Z,,
+valley_pi_w_f000073_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_pi_w_f000073_d1.png,2026-12-06T00:18:06Z,,
+valley_sm_e_f000042_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_sm_e_f000042_d1.png,2026-12-06T00:18:07Z,,
+valley_sm_e_f000045_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_sm_e_f000045_d1.png,2026-12-06T00:18:09Z,,
+valley_sm_e_f000048_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_sm_e_f000048_d1.png,2026-12-06T00:18:10Z,,
+valley_sm_e_f000051_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_sm_e_f000051_d1.png,2026-12-06T00:18:11Z,,
+valley_sm_e_f000054_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_sm_e_f000054_d1.png,2026-12-06T00:18:11Z,,
+valley_sm_e_f000057_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_sm_e_f000057_d1.png,2026-12-06T00:18:12Z,,
+valley_sm_e_f000060_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_sm_e_f000060_d1.png,2026-12-06T00:18:14Z,,
+valley_sm_e_f000063_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_sm_e_f000063_d1.png,2026-12-06T00:18:15Z,,
+valley_sm_e_f000069_d1,accepted,0,0,1.0,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks/valley_sm_e_f000069_d1.png,2026-12-06T00:18:17Z,,
+valley_sm_e_f000064_d1,revised,2,0,0.8293552812071331,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks_reviewed/valley_sm_e_f000064_d1.png,2026-12-06T06:50:59Z,"Claude (assistente de IA), a pedido do autor",sem a nuvem branca do topo
+valley_sm_e_f000066_d1,revised,2,2,0.9698444202573788,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks_reviewed/valley_sm_e_f000066_d1.png,2026-12-06T06:51:00Z,"Claude (assistente de IA), a pedido do autor",sem a nuvem branca do topo
+valley_sm_e_f000067_d1,revised,2,6,0.8381941011698797,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks_reviewed/valley_sm_e_f000067_d1.png,2026-12-06T06:51:00Z,"Claude (assistente de IA), a pedido do autor",sem a nuvem branca do topo
+valley_sm_e_f000068_d1,revised,2,6,0.8406643943082833,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks_reviewed/valley_sm_e_f000068_d1.png,2026-12-06T06:51:00Z,"Claude (assistente de IA), a pedido do autor",sem a nuvem branca do topo
+valley_sm_e_f000070_d1,revised,2,4,0.9003047232097512,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks_reviewed/valley_sm_e_f000070_d1.png,2026-12-06T06:51:01Z,"Claude (assistente de IA), a pedido do autor",sem a nuvem branca do topo
+valley_lp_n_f000048_d1,revised,2,3,0.5764320785597381,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks_reviewed/valley_lp_n_f000048_d1.png,2026-12-06T06:51:01Z,"Claude (assistente de IA), a pedido do autor",sem o morro em sombra abaixo do horizonte
+valley_pi_w_f000043_d1,rejected,0,0,,,2026-12-06T06:51:01Z,"Claude (assistente de IA), a pedido do autor",fumaça quase invisível; a máscara cobria a crista escura do horizonte
+valley_lp_n_f000050_d1,revised,4,2,0.4330655957161981,outputs/yolo_20261205-221315_d384e19df__anotacao/segmentation/masks_reviewed/valley_lp_n_f000050_d1.png,2026-12-06T07:48:59Z,"Claude (assistente de IA), a pedido do autor",coluna inteira (antes em duas partes)

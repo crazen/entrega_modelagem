@@ -1,0 +1,1 @@
+Cadeia B copiada de outputs/yolo_20261205-163845_df82726e6__anotacao (independe do detector; mesma revisão de máscaras).

@@ -1,0 +1,10 @@
+
+=== superres ===
+Ultralytics 8.4.227  Python-3.11.9 torch-2.11.0+cu128 CUDA:0 (NVIDIA GeForce RTX 4070, 12282MiB)
+           AP50  precision  recall     f1    psnr   ssim  psnr_plume  edge_ratio_plume  edge_ratio_background  sam_iou_vs_original  sam_boundary_f1_vs_original
+original  0.525      0.552   0.485  0.516     NaN    NaN         NaN               NaN                    NaN                  NaN                          NaN
+bicubic   0.356      0.600   0.364  0.453  30.921  0.850      36.592             0.084                  0.028                0.896                        0.923
+FSRCNN    0.342      0.600   0.364  0.453  30.582  0.836      35.786             0.192                  0.078                0.886                        0.915
+ESPCN     0.336      0.765   0.394  0.520  30.631  0.838      35.816             0.118                  0.042                0.909                        0.918
+-> outputs/yolo_20261205-221315_d384e19df/superres
+--- superres concluído em 66.0 s

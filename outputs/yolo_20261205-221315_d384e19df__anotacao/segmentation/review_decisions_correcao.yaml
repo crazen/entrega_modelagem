@@ -1,0 +1,46 @@
+revisor: Claude (assistente de IA), a pedido do autor
+data: '2026-12-06'
+criterio: 'correção pedida pelo autor depois de conferir as máscaras: nuvem branca grudada no topo
+  da pluma (San Miguel) e máscaras que pegavam terreno em sombra no horizonte. Mesma caixa anotada +
+  pontos positivos na pluma e negativos nas nuvens/terreno, conferidas em recorte ampliado com
+  grade. Em San Miguel os negativos ficam sobre os pixels brancos do cúmulo que encosta na máscara
+  (V >= 235, S <= 45) e `excluir_branco` remove o que sobrar do cúmulo. Em Los Pinos o topo branco
+  dos quadros finais é pirocúmulo da própria pluma e foi mantido.'
+decisoes:
+- seg_id: valley_sm_e_f000064_d1
+  status: revised
+  pos: [[400, 420], [380, 340]]
+  excluir_branco: [225, 50, 5]
+  nota: sem a nuvem branca do topo
+- seg_id: valley_sm_e_f000066_d1
+  status: revised
+  pos: [[420, 430], [380, 350]]
+  neg: [[366, 255], [326, 270]]
+  excluir_branco: [225, 50, 5]
+  nota: sem a nuvem branca do topo
+- seg_id: valley_sm_e_f000067_d1
+  status: revised
+  pos: [[420, 420], [360, 320]]
+  neg: [[347, 244], [367, 255], [373, 257], [305, 264], [311, 294], [310, 310]]
+  excluir_branco: [225, 50, 5]
+  nota: sem a nuvem branca do topo
+- seg_id: valley_sm_e_f000068_d1
+  status: revised
+  pos: [[430, 420], [360, 320]]
+  neg: [[342, 245], [361, 251], [311, 294], [310, 309], [309, 324], [309, 334]]
+  excluir_branco: [225, 50, 5]
+  nota: sem a nuvem branca do topo
+- seg_id: valley_sm_e_f000070_d1
+  status: revised
+  pos: [[420, 420], [360, 330]]
+  neg: [[342, 248], [369, 256], [311, 294], [310, 311]]
+  excluir_branco: [225, 50, 5]
+  nota: sem a nuvem branca do topo
+- seg_id: valley_lp_n_f000048_d1
+  status: revised
+  pos: [[1100, 385], [1130, 395]]
+  neg: [[1110, 425], [1140, 425], [1080, 350]]
+  nota: sem o morro em sombra abaixo do horizonte
+- seg_id: valley_pi_w_f000043_d1
+  status: rejected
+  nota: fumaça quase invisível; a máscara cobria a crista escura do horizonte

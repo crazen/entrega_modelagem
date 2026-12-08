@@ -1,0 +1,19 @@
+# Instale com setup.ps1 (Windows) ou setup.sh (Linux/Colab): o OpenCV "contrib"
+# (necessário para a super-resolução) precisa substituir o opencv-python que o
+# ultralytics instala.
+ultralytics>=8.3.0
+opencv-contrib-python>=4.8,<5   # OpenCV 5 removeu o importador TensorFlow usado pelo dnn_superres
+numpy
+pandas
+matplotlib
+pyyaml
+scikit-image
+scipy
+xarray
+netCDF4
+cdsapi>=0.7.2
+requests
+tqdm
+tzdata
+pyarrow>=14          # leitura do Pyro-SDIS (parquet)
+markdown>=3.5         # relatório em HTML/PDF (python run.py export)

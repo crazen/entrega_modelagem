@@ -1,0 +1,109 @@
+revisor: Claude (assistente de IA), a pedido do autor; pendente de conferência do
+  autor
+criterio: 'inspeção visual de recortes ampliados ao redor da caixa, com a máscara
+  sobreposta; amostra sistemática (1 a cada 3 quadros de cada câmera) + quadros vizinhos
+  dos casos duvidosos. Aceita: a máscara cobre a fumaça visível da coluna e o pirocúmulo
+  ligado a ela sem incluir nuvens isoladas, terreno ou céu. Refeita (caixa + pontos)
+  quando falta parte da coluna ou entra nuvem vizinha.'
+decisoes:
+- seg_id: valley_lp_n_f000043_d1
+  status: accepted
+- seg_id: valley_lp_n_f000045_d1
+  status: accepted
+- seg_id: valley_lp_n_f000046_d1
+  status: accepted
+- seg_id: valley_lp_n_f000047_d1
+  status: accepted
+- seg_id: valley_lp_n_f000048_d1
+  status: accepted
+- seg_id: valley_lp_n_f000049_d1
+  status: revised
+  pos:
+  - - 1157
+    - 412
+  - - 1094
+    - 376
+  nota: máscara cobria só a fumaça rala deslocada para a esquerda e deixava de fora
+    a coluna escura da base; ponto positivo na base
+- seg_id: valley_lp_n_f000050_d1
+  status: revised
+  pos:
+  - - 1130
+    - 400
+  - - 1071
+    - 362
+  nota: 'idem f049: coluna escura da base fora da máscara; ponto positivo na base'
+- seg_id: valley_lp_n_f000051_d1
+  status: accepted
+- seg_id: valley_lp_n_f000052_d1
+  status: accepted
+- seg_id: valley_lp_n_f000055_d1
+  status: accepted
+- seg_id: valley_lp_n_f000058_d1
+  status: accepted
+- seg_id: valley_lp_n_f000061_d1
+  status: accepted
+- seg_id: valley_lp_n_f000064_d1
+  status: accepted
+- seg_id: valley_lp_n_f000067_d1
+  status: accepted
+- seg_id: valley_lp_n_f000070_d1
+  status: accepted
+- seg_id: valley_pi_w_f000043_d1
+  status: accepted
+- seg_id: valley_pi_w_f000046_d1
+  status: accepted
+- seg_id: valley_pi_w_f000049_d1
+  status: accepted
+- seg_id: valley_pi_w_f000052_d1
+  status: accepted
+- seg_id: valley_pi_w_f000055_d1
+  status: accepted
+- seg_id: valley_pi_w_f000058_d1
+  status: accepted
+- seg_id: valley_pi_w_f000061_d1
+  status: accepted
+- seg_id: valley_pi_w_f000064_d1
+  status: accepted
+- seg_id: valley_pi_w_f000067_d1
+  status: accepted
+  nota: topo se funde aos cúmulos; mantido como pirocúmulo ligado à coluna (definição)
+- seg_id: valley_pi_w_f000070_d1
+  status: revised
+  pos:
+  - - 790
+    - 400
+  neg:
+  - - 900
+    - 300
+  - - 930
+    - 262
+  - - 880
+    - 262
+  nota: máscara invadia a faixa de cúmulos à direita do pirocúmulo; ponto negativo
+    no cúmulo
+- seg_id: valley_pi_w_f000073_d1
+  status: accepted
+  nota: inclui parte da faixa de cúmulos à direita; a correção com 1 e depois 3 pontos
+    negativos não separou pirocúmulo e cúmulos (a máscara só trocou de lado o pedaço
+    de nuvem). Mantida a automática; limitação registrada.
+- seg_id: valley_sm_e_f000041_d1
+  status: accepted
+- seg_id: valley_sm_e_f000044_d1
+  status: accepted
+- seg_id: valley_sm_e_f000047_d1
+  status: accepted
+- seg_id: valley_sm_e_f000050_d1
+  status: accepted
+- seg_id: valley_sm_e_f000053_d1
+  status: accepted
+- seg_id: valley_sm_e_f000056_d1
+  status: accepted
+- seg_id: valley_sm_e_f000059_d1
+  status: accepted
+- seg_id: valley_sm_e_f000062_d1
+  status: accepted
+- seg_id: valley_sm_e_f000065_d1
+  status: accepted
+- seg_id: valley_sm_e_f000068_d1
+  status: accepted

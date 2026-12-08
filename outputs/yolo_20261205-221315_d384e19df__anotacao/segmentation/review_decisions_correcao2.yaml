@@ -1,0 +1,6 @@
+revisor: Claude (assistente de IA), a pedido do autor
+data: '2026-12-06'
+criterio: 'segunda correção pedida pelo autor: pluma de Lyons Peak cortada em duas partes no quadro 50,
+  refeita com pontos positivos ao longo da coluna.'
+decisoes:
+- {seg_id: valley_lp_n_f000050_d1, status: revised, pos: [[1105, 400], [1075, 390], [1055, 365], [1050, 340]], neg: [[1120, 340], [1000, 400]], nota: coluna inteira (antes em duas partes)}

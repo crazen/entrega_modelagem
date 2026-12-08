@@ -1,0 +1,366 @@
+descricao: Procedência dos rótulos das sequências HPWREN (data/labels/<video>_f*.txt).
+regras:
+  negativos_automaticos: 'offset FIgLib <= -120 s: rótulo vazio gerado por `extract`
+    (sem fumaça visível, por definição do FIgLib).'
+  pyro_sdis: rótulos originais do conjunto Pyro-SDIS (pyro_*.txt).
+  anotacao_assistida_por_ia: 'Quadros pós-ignição anotados por um assistente de IA
+    (Claude) a pedido do autor: sugestões do detector Pyronear + leitura visual de
+    recortes ampliados com grade de coordenadas, caixas em quadros-chave e interpolação
+    linear entre eles, seguida de conferência quadro a quadro. Quadros sem fumaça
+    distinguível a olho nu ficaram com rótulo vazio.'
+  revisao_humana: 'Feita pelo autor em 2026-12-01: conferência quadro a quadro das
+    3 vistas do Valley Fire (conjunto de teste) e das sequências de treino com `python
+    run.py annotate`; 8 quadros corrigidos (caixas ajustadas, redesenhadas ou ampliadas
+    para incluir parte destacada da fumaça, sempre 1 caixa por pluma), os demais aprovados
+    sem alteração.'
+gerado_utc: '2026-12-01T22:51:28Z'
+quadros_anotados_por_ia:
+- bridge_stgo_e_f000020
+- bridge_stgo_e_f000021
+- bridge_stgo_e_f000022
+- bridge_stgo_e_f000023
+- bridge_stgo_e_f000024
+- bridge_stgo_e_f000025
+- bridge_stgo_e_f000026
+- bridge_stgo_e_f000027
+- bridge_stgo_e_f000028
+- bridge_stgo_e_f000029
+- bridge_stgo_e_f000030
+- bridge_stgo_e_f000031
+- bridge_stgo_e_f000032
+- bridge_stgo_e_f000033
+- bridge_stgo_e_f000034
+- bridge_stgo_e_f000035
+- bridge_stgo_e_f000036
+- bridge_stgo_e_f000037
+- bridge_stgo_e_f000038
+- bridge_stgo_e_f000039
+- cranston_hp_n_f000020
+- cranston_hp_n_f000021
+- cranston_hp_n_f000022
+- cranston_hp_n_f000023
+- cranston_hp_n_f000024
+- cranston_hp_n_f000025
+- cranston_hp_n_f000026
+- cranston_hp_n_f000027
+- cranston_hp_n_f000028
+- cranston_hp_n_f000029
+- cranston_hp_n_f000030
+- cranston_hp_n_f000031
+- cranston_hp_n_f000032
+- cranston_hp_n_f000033
+- cranston_hp_n_f000034
+- cranston_hp_n_f000035
+- cranston_hp_n_f000036
+- cranston_hp_n_f000037
+- cranston_hp_n_f000038
+- cranston_hp_n_f000039
+- cranston_hp_n_f000040
+- fairview_bh_n_f000022
+- fairview_bh_n_f000023
+- fairview_bh_n_f000024
+- fairview_bh_n_f000025
+- fairview_bh_n_f000026
+- fairview_bh_n_f000027
+- fairview_bh_n_f000028
+- fairview_bh_n_f000029
+- fairview_bh_n_f000030
+- fairview_bh_n_f000031
+- fairview_bh_n_f000032
+- fairview_bh_n_f000033
+- fairview_bh_n_f000034
+- fairview_bh_n_f000035
+- fairview_bh_n_f000036
+- fairview_bh_n_f000037
+- fairview_bh_n_f000038
+- fairview_bh_n_f000039
+- pauma_bh_w_f000019
+- pauma_bh_w_f000020
+- pauma_bh_w_f000021
+- pauma_bh_w_f000022
+- pauma_bh_w_f000023
+- pauma_bh_w_f000024
+- pauma_bh_w_f000025
+- pauma_bh_w_f000026
+- pauma_bh_w_f000027
+- pauma_bh_w_f000028
+- pauma_bh_w_f000029
+- pauma_bh_w_f000030
+- pauma_bh_w_f000031
+- pauma_bh_w_f000032
+- pauma_bh_w_f000033
+- pauma_bh_w_f000034
+- pauma_bh_w_f000035
+- pauma_bh_w_f000036
+- pauma_bh_w_f000037
+- pauma_bh_w_f000038
+- pauma_bh_w_f000039
+- ranch2_wilson_e_f000018
+- ranch2_wilson_e_f000019
+- ranch2_wilson_e_f000020
+- ranch2_wilson_e_f000021
+- ranch2_wilson_e_f000022
+- ranch2_wilson_e_f000023
+- ranch2_wilson_e_f000024
+- ranch2_wilson_e_f000025
+- ranch2_wilson_e_f000026
+- ranch2_wilson_e_f000027
+- ranch2_wilson_e_f000028
+- ranch2_wilson_e_f000029
+- ranch2_wilson_e_f000030
+- ranch2_wilson_e_f000031
+- ranch2_wilson_e_f000032
+- ranch2_wilson_e_f000033
+- ranch2_wilson_e_f000034
+- ranch2_wilson_e_f000035
+- ranch2_wilson_e_f000036
+- ranch2_wilson_e_f000037
+- springs_om_n_f000013
+- springs_om_n_f000014
+- springs_om_n_f000015
+- springs_om_n_f000016
+- springs_om_n_f000017
+- springs_om_n_f000018
+- springs_om_n_f000019
+- springs_om_n_f000020
+- springs_om_n_f000021
+- springs_om_n_f000022
+- springs_om_n_f000023
+- springs_om_n_f000024
+- springs_om_n_f000025
+- springs_om_n_f000026
+- springs_om_n_f000027
+- springs_om_n_f000028
+- springs_om_n_f000029
+- springs_om_n_f000030
+- springs_om_n_f000031
+- springs_om_n_f000032
+- valley_lp_n_f000039
+- valley_lp_n_f000040
+- valley_lp_n_f000041
+- valley_lp_n_f000042
+- valley_lp_n_f000043
+- valley_lp_n_f000044
+- valley_lp_n_f000045
+- valley_lp_n_f000046
+- valley_lp_n_f000047
+- valley_lp_n_f000048
+- valley_lp_n_f000049
+- valley_lp_n_f000050
+- valley_lp_n_f000051
+- valley_lp_n_f000052
+- valley_lp_n_f000053
+- valley_lp_n_f000054
+- valley_lp_n_f000055
+- valley_lp_n_f000056
+- valley_lp_n_f000057
+- valley_lp_n_f000058
+- valley_lp_n_f000059
+- valley_lp_n_f000060
+- valley_lp_n_f000061
+- valley_lp_n_f000062
+- valley_lp_n_f000063
+- valley_lp_n_f000064
+- valley_lp_n_f000065
+- valley_lp_n_f000066
+- valley_lp_n_f000067
+- valley_lp_n_f000068
+- valley_lp_n_f000069
+- valley_lp_n_f000070
+- valley_lp_n_f000071
+- valley_lp_n_f000072
+- valley_pi_w_f000039
+- valley_pi_w_f000040
+- valley_pi_w_f000041
+- valley_pi_w_f000042
+- valley_pi_w_f000043
+- valley_pi_w_f000044
+- valley_pi_w_f000045
+- valley_pi_w_f000046
+- valley_pi_w_f000047
+- valley_pi_w_f000048
+- valley_pi_w_f000049
+- valley_pi_w_f000050
+- valley_pi_w_f000051
+- valley_pi_w_f000052
+- valley_pi_w_f000053
+- valley_pi_w_f000054
+- valley_pi_w_f000055
+- valley_pi_w_f000056
+- valley_pi_w_f000057
+- valley_pi_w_f000058
+- valley_pi_w_f000059
+- valley_pi_w_f000060
+- valley_pi_w_f000061
+- valley_pi_w_f000062
+- valley_pi_w_f000063
+- valley_pi_w_f000064
+- valley_pi_w_f000065
+- valley_pi_w_f000066
+- valley_pi_w_f000067
+- valley_pi_w_f000068
+- valley_pi_w_f000069
+- valley_pi_w_f000070
+- valley_pi_w_f000071
+- valley_pi_w_f000072
+- valley_pi_w_f000073
+- valley_pi_w_f000074
+- valley_sm_e_f000039
+- valley_sm_e_f000040
+- valley_sm_e_f000041
+- valley_sm_e_f000042
+- valley_sm_e_f000043
+- valley_sm_e_f000044
+- valley_sm_e_f000045
+- valley_sm_e_f000046
+- valley_sm_e_f000047
+- valley_sm_e_f000048
+- valley_sm_e_f000049
+- valley_sm_e_f000050
+- valley_sm_e_f000051
+- valley_sm_e_f000052
+- valley_sm_e_f000053
+- valley_sm_e_f000054
+- valley_sm_e_f000055
+- valley_sm_e_f000056
+- valley_sm_e_f000057
+- valley_sm_e_f000058
+- valley_sm_e_f000059
+- valley_sm_e_f000060
+- valley_sm_e_f000061
+- valley_sm_e_f000062
+- valley_sm_e_f000063
+- valley_sm_e_f000064
+- valley_sm_e_f000065
+- valley_sm_e_f000066
+- valley_sm_e_f000067
+- valley_sm_e_f000068
+- valley_sm_e_f000069
+- valley_sm_e_f000070
+quadros_corrigidos_na_revisao:
+- valley_sm_e_f000057
+- valley_sm_e_f000059
+- valley_sm_e_f000065
+- valley_pi_w_f000061
+- valley_lp_n_f000044
+- valley_lp_n_f000045
+- valley_lp_n_f000046
+- valley_lp_n_f000047
+acrescimo_2026_12_06:
+  motivo: faltavam plumas grandes no treino e na validação (ver relatório, seção 4); 4 incêndios FIgLib acrescentados
+  sequencias:
+    treino:
+    - bobcat_wilson_e
+    - holy_sp_s
+    - bridge_marconi_n
+    validacao:
+    - palisades_69bravo_e
+  metodo: Sugestões do assistente Pyronear (data/labels_pre) conferidas quadro a quadro por um assistente de IA
+    (Claude), a pedido do autor, em recortes ampliados com grade de coordenadas de 50 px. Quando a sugestão cobria
+    só a base, a caixa foi redesenhada para envolver toda a fumaça visível (coluna, deriva e pirocúmulo ligado),
+    seguindo project.definition; 1 caixa por pluma.
+  regra_quadros_ambiguos: 'Sem fumaça distinguível: rótulo vazio (mesma regra das demais sequências). Fumaça possível
+    mas indistinguível do véu de névoa: quadro EXCLUÍDO (sem arquivo de rótulo), para não criar nem negativo falso
+    nem positivo duvidoso.'
+  revisao_humana: 'feita pelo autor em 2026-12-06 com `python run.py annotate`: a maioria das caixas aprovada sem
+    alteração; 11 quadros da fase inicial (fumaça tênue) alterados, todos os 7 quadros antes excluídos receberam
+    decisão'
+  quadros_com_caixa:
+  - bobcat_wilson_e_f000023
+  - bobcat_wilson_e_f000024
+  - bobcat_wilson_e_f000025
+  - bobcat_wilson_e_f000026
+  - bobcat_wilson_e_f000027
+  - bobcat_wilson_e_f000028
+  - bobcat_wilson_e_f000029
+  - bobcat_wilson_e_f000030
+  - bobcat_wilson_e_f000031
+  - bobcat_wilson_e_f000032
+  - bobcat_wilson_e_f000033
+  - bobcat_wilson_e_f000034
+  - bobcat_wilson_e_f000035
+  - bobcat_wilson_e_f000036
+  - bobcat_wilson_e_f000037
+  - bobcat_wilson_e_f000038
+  - bobcat_wilson_e_f000039
+  - bobcat_wilson_e_f000040
+  - bridge_marconi_n_f000020
+  - bridge_marconi_n_f000021
+  - bridge_marconi_n_f000022
+  - bridge_marconi_n_f000025
+  - bridge_marconi_n_f000026
+  - bridge_marconi_n_f000027
+  - bridge_marconi_n_f000028
+  - bridge_marconi_n_f000029
+  - bridge_marconi_n_f000030
+  - bridge_marconi_n_f000031
+  - bridge_marconi_n_f000032
+  - bridge_marconi_n_f000033
+  - bridge_marconi_n_f000034
+  - bridge_marconi_n_f000035
+  - bridge_marconi_n_f000036
+  - bridge_marconi_n_f000037
+  - bridge_marconi_n_f000038
+  - bridge_marconi_n_f000039
+  - bridge_marconi_n_f000040
+  - holy_sp_s_f000019
+  - holy_sp_s_f000020
+  - holy_sp_s_f000021
+  - holy_sp_s_f000022
+  - holy_sp_s_f000023
+  - holy_sp_s_f000024
+  - holy_sp_s_f000025
+  - holy_sp_s_f000026
+  - holy_sp_s_f000027
+  - holy_sp_s_f000028
+  - holy_sp_s_f000029
+  - holy_sp_s_f000030
+  - holy_sp_s_f000031
+  - holy_sp_s_f000032
+  - holy_sp_s_f000033
+  - holy_sp_s_f000034
+  - holy_sp_s_f000035
+  - palisades_69bravo_e_f000021
+  - palisades_69bravo_e_f000022
+  - palisades_69bravo_e_f000023
+  - palisades_69bravo_e_f000024
+  - palisades_69bravo_e_f000025
+  - palisades_69bravo_e_f000026
+  - palisades_69bravo_e_f000027
+  - palisades_69bravo_e_f000028
+  - palisades_69bravo_e_f000029
+  - palisades_69bravo_e_f000030
+  - palisades_69bravo_e_f000031
+  - palisades_69bravo_e_f000032
+  - palisades_69bravo_e_f000033
+  - palisades_69bravo_e_f000034
+  - palisades_69bravo_e_f000035
+  - palisades_69bravo_e_f000036
+  - palisades_69bravo_e_f000037
+  - palisades_69bravo_e_f000038
+  - palisades_69bravo_e_f000039
+  quadros_vazios:
+  - bobcat_wilson_e_f000020
+  - bobcat_wilson_e_f000021
+  - bobcat_wilson_e_f000022
+  - bridge_marconi_n_f000023
+  - bridge_marconi_n_f000024
+  - holy_sp_s_f000017
+  - holy_sp_s_f000018
+  - palisades_69bravo_e_f000019
+  - palisades_69bravo_e_f000020
+  quadros_excluidos: []
+  quadros_alterados_pelo_autor:
+    caixa_acrescentada:
+    - bobcat_wilson_e_f000023
+    - bobcat_wilson_e_f000024
+    - holy_sp_s_f000019
+    - palisades_69bravo_e_f000021
+    - bridge_marconi_n_f000020
+    - bridge_marconi_n_f000021
+    - bridge_marconi_n_f000022
+    - bridge_marconi_n_f000025
+    - bridge_marconi_n_f000026
+    marcado_sem_pluma:
+    - bridge_marconi_n_f000023
+    - bridge_marconi_n_f000024

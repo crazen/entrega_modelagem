@@ -1,0 +1,204 @@
+# =============================================================================
+# Configuração do projeto de detecção e análise de pluma
+# Todos os caminhos são relativos a `root` (que é relativo a este arquivo).
+# Cada etapa registra o hash deste arquivo em experiments/registry.jsonl.
+# =============================================================================
+root: ..
+
+project:
+  name: pluma-deteccao
+  class_name: pluma
+  seed: 42
+  # Definição operacional do que é considerado "pluma" neste projeto (seção 1).
+  definition: >
+    Pluma é a coluna contínua de fumaça visível que se origina de uma fonte
+    identificável (aqui, a frente de um incêndio de vegetação), incluindo o corpo
+    principal, a porção dispersa pelo vento enquanto ainda for distinguível do
+    fundo a olho nu e o topo condensado (pirocúmulo) quando ligado à coluna sem
+    interrupção. A caixa delimitadora envolve toda essa fumaça. Não são pluma:
+    nuvens naturais (mesmo vizinhas à coluna), névoa/fumaça difusa sem fonte
+    definida, poeira, reflexos e manchas na lente.
+  included_variations:
+    - fumaça branca, cinza e escura
+    - pluma contra céu limpo, céu com nuvens e contra montanhas
+    - iluminação frontal, lateral e contraluz; meio-dia e fim de tarde
+    - pluma vertical, inclinada pelo vento e com pirocúmulo
+    - pluma próxima (~10 km) e distante (dezenas de km)
+  excluded:
+    - nuvens isoladas, inclusive cúmulos ao lado da coluna
+    - névoa/fumaça difusa sem fonte definida
+    - chamas (não aparecem nas sequências escolhidas)
+
+paths:
+  raw_videos: data/raw/videos          # originais (nunca são modificados)
+  raw_negatives: data/raw/negatives    # imagens sem pluma (nuvens, névoa...)
+  metadata: data/metadata/videos.yaml  # metadados de cada vídeo/sequência
+  interim: data/interim                # quadros extraídos + manifestos
+  labels: data/labels                  # anotações YOLO (uma .txt por imagem)
+  dataset: data/dataset                # conjuntos versionados treino/val/teste
+  era5: data/era5                      # dados meteorológicos baixados
+  external: data/external              # conjuntos públicos (Pyro-SDIS, cadastro HPWREN)
+  models: models                       # pesos treinados (por run_id)
+  outputs: outputs                     # resultados (por run_id)
+  experiments: experiments             # registro de experimentos
+
+# -----------------------------------------------------------------------------
+# 3  Fontes públicas (python run.py fetch). As sequências HPWREN FIgLib são
+#    descritas uma a uma em data/metadata/videos.yaml.
+# -----------------------------------------------------------------------------
+datasets:
+  pyro_sdis:            # câmeras fixas na França, rótulos YOLO, Apache-2.0
+    split: val          # parte "val" do Hugging Face (1129 imagens, 122 MB)
+    revision: ebfc02d0cba7f7dfe0623d13bcf0f0aa8a38e3ee   # versão fixa do Hugging Face (reprodutibilidade)
+    max_images: 600     # amostra estratificada (mantém a fração de falsos alarmes)
+  assistant_model:      # SÓ para sugerir caixas na anotação (pode ter visto HPWREN)
+    repo: yolo11s_rapid-raccoon_v8.1.0
+    imgsz: 1024
+    conf: 0.15
+
+# -----------------------------------------------------------------------------
+# 3 / 5  Extração de quadros e pré-processamento
+# -----------------------------------------------------------------------------
+extract:
+  fps: 2.0              # quadros por segundo extraídos do vídeo
+  max_side: 1280        # redimensiona o maior lado (null = resolução original)
+  jpeg_quality: 95
+  auto_orientation: true  # aplica a rotação gravada nos metadados do vídeo
+
+# -----------------------------------------------------------------------------
+# 4  Divisão dos dados (agrupada por vídeo / sequência)
+# -----------------------------------------------------------------------------
+split:
+  seed: 42
+  ratios: {train: 0.70, val: 0.15, test: 0.15}
+  # Atribuição fixa de grupos (id do vídeo, "ext_<nome>" ou "neg_<arquivo>").
+  # Recomendado: o vídeo gravado por você inteiro no teste, ex.:
+  #   fixed: {video01: test, ext_smoke: train}
+  # Valley Fire (3 câmeras, mesmo evento) inteiro no teste; sítios HPWREN de
+  # treino fixos; os sítios do Pyro-SDIS são sorteados por grupo (70/15/15).
+  fixed:
+    valley2020: test
+    site_hp: train
+    site_wilson: train
+    site_stgo: train
+    site_om: train
+    site_marconi: train   # acrescentado em 06/12/2026 (Bridge Fire, outra câmera)
+    site_bh: val
+    site_69bravo: val     # acrescentado em 06/12/2026 (Palisades Fire): a validação passa a ter plumas grandes
+  # Se restarem menos de 3 grupos para dividir, cada vídeo é cortado em
+  # blocos temporais contíguos, descartando `gap_seconds` entre os blocos para
+  # evitar quadros quase idênticos em treino e teste.
+  gap_seconds: 10
+  # Zoom digital a partir dos originais HPWREN (3072 px), SÓ no treino. Motivo: no
+  # treino quase todas as caixas são pequenas (<2% da imagem; Pyro-SDIS é detecção
+  # precoce), mas uma pluma observada por dezenas de minutos cresce até ocupar 10-50%
+  # do quadro. O recorte simula uma câmera mais próxima/campo de visão mais estreito.
+  # Cada recorte com pluma tem um par sem pluma (quadro pré-ignição, mesmo zoom).
+  zoom_augment:
+    enabled: true
+    targets: [0.06, 0.15, 0.35]   # fração da área do recorte ocupada pela caixa
+    min_zoom: 1.3                 # abaixo disso o recorte quase não muda a escala
+    max_upsample: 2.0             # recorte de no mínimo 640 px (no máx. 2x de ampliação)
+    seed: 42
+
+# -----------------------------------------------------------------------------
+# 6  Detector YOLO
+# -----------------------------------------------------------------------------
+yolo:
+  model: yolo11s.pt       # pesos COCO; yolo11s foi o escolhido pela validação entre 5 treinos (models/model_selection.json)
+  imgsz: 640
+  epochs: 80              # GPU RTX 4070 (12 GB): segundos por época. Em CPU (6 GB RAM, lote 4): ~6.8 min/época
+  batch: 16               # GPU 12 GB. Em CPU com 6 GB de RAM use 4 (lote 8 a 640 px estoura a memória)
+  patience: 20
+  device: "0"             # "cpu", "0" (GPU) ...
+  workers: 2              # 16 GB de RAM: 4 workers a 1280 px esgotam a memória no Windows
+  deterministic: true
+  optimizer: auto
+  # Aumento de dados: apenas variações plausíveis para câmera fixa ao ar livre.
+  augment:
+    hsv_h: 0.01         # matiz quase fixa (cor da fumaça/céu não muda muito)
+    hsv_s: 0.4          # saturação: céu limpo x nublado
+    hsv_v: 0.4          # brilho: horários/exposição diferentes
+    degrees: 0.0        # sem rotação: a pluma sobe (gravidade/empuxo)
+    translate: 0.1
+    scale: 0.3          # distância câmera-pluma diferente
+    shear: 0.0
+    perspective: 0.0
+    flipud: 0.0         # sem inversão vertical (pluma de cabeça para baixo não é plausível)
+    fliplr: 0.5         # espelhamento horizontal: vento para a esquerda/direita
+    mosaic: 0.5
+    mixup: 0.0
+    erasing: 0.0
+    close_mosaic: 10
+
+detect:
+  conf: 0.25            # limiar de confiança padrão
+  iou_nms: 0.5
+  match_iou: 0.5        # IoU mínimo para considerar acerto (TP)
+  max_det_per_frame: 1  # quantas detecções por quadro seguem para a análise
+  gallery_size: 16      # imagens no mosaico de anotações x predições
+
+# -----------------------------------------------------------------------------
+# 7  Segmentação assistida por SAM
+# -----------------------------------------------------------------------------
+sam:
+  model: sam2.1_b.pt    # sam2.1_t/s/b.pt, sam_b.pt, mobile_sam.pt (em CPU, prefira sam2.1_t ou mobile_sam)
+  box_margin: 0.03      # expande a caixa do YOLO (fração do lado)
+  jitter: 0.06          # perturbação da caixa para medir estabilidade
+  center_point: true    # testa também caixa + ponto positivo no centro de massa
+  postprocess:
+    open_kernel: 3
+    keep_largest: true
+    fill_holes: true
+    clip_to_box_margin: 0.15  # remove o que vazar muito da caixa
+  qc:                   # critérios de validação automática
+    min_score: 0.5
+    min_stability: 0.80 # IoU médio entre prompts perturbados
+    min_box_fill: 0.05  # máscara deve ocupar ao menos 5% da caixa
+    max_box_fill: 0.98
+  accept_qc_auto: true  # máscaras não revisadas que passam no QC contam como validadas
+  overlay_every: 5      # salva sobreposição a cada N quadros
+
+# -----------------------------------------------------------------------------
+# 8  Análise temporal
+# -----------------------------------------------------------------------------
+tracking:
+  max_gap_s: 3.0        # intervalo máximo (s) para ligar observações consecutivas...
+  max_gap_steps: 2.5    # ...ou 2.5 × passo entre quadros, o que for maior (FIgLib: 60 s -> 150 s)
+  gate_iou: 0.05
+  gate_dist: 0.25       # distância máx. entre centroides (fração da diagonal)
+  smooth_window: 3      # mediana móvel (em observações) antes de calcular Δc
+
+# -----------------------------------------------------------------------------
+# 9  ERA5
+# -----------------------------------------------------------------------------
+era5:
+  source: auto          # auto | cds | openmeteo  (auto: CDS se ~/.cdsapirc existir)
+  single_levels:
+    - 10m_u_component_of_wind
+    - 10m_v_component_of_wind
+    - 100m_u_component_of_wind
+    - 100m_v_component_of_wind
+    - 2m_temperature
+    - 2m_dewpoint_temperature
+    - total_precipitation
+    - surface_pressure  # identifica níveis de pressão abaixo do terreno
+  # A coluna do Valley Fire chega a vários km (pirocúmulo): níveis até 500 hPa (~5.8 km)
+  pressure_levels: [1000, 925, 850, 700, 500]   # hPa (u, v, t)
+  area_margin_deg: 0.5
+  spatial_method: bilinear  # nearest | bilinear
+  pad_hours: 2
+
+wind:
+  levels: [10m, 100m, 925hPa, 850hPa, 700hPa, 500hPa]
+  min_lateral_ms: 0.5   # abaixo disso o vento é quase na linha de visada: inconclusivo
+
+# -----------------------------------------------------------------------------
+# 5  Super-resolução
+# -----------------------------------------------------------------------------
+superres:
+  factor: 4             # degradação/ampliação
+  methods: [bicubic, FSRCNN, ESPCN]   # EDSR também disponível (lento em CPU)
+  model_dir: models/superres
+  max_images: 40
+  sam_on_test: true

@@ -1,0 +1,343 @@
+{
+  "created_utc": "2026-12-06T00:58:38Z",
+  "transforms": [
+    {
+      "video_id": "valley_sm_e",
+      "source": "data/raw/figlib/20200905_ValleyFire_sm-e-mobo-c",
+      "kind": "sequência de imagens (horário do nome do arquivo)",
+      "n_source_images": 71,
+      "frame_interval_s_median": 60.0,
+      "duration_s": 4200.0,
+      "extract_fps_effective": 0.016666666666666666,
+      "extra_rotation_deg": 0,
+      "original_size": [
+        3072,
+        2048
+      ],
+      "output_size": [
+        1280,
+        853
+      ],
+      "max_side": 1280,
+      "format": "JPEG q=95",
+      "n_extracted": 71,
+      "start_time_utc": "2020-09-05T20:49:29.000Z",
+      "timezone": "America/Los_Angeles",
+      "auto_negative": "offset <= -120 s",
+      "n_auto_negative": 39,
+      "n_auto_negative_new_labels": 0
+    },
+    {
+      "video_id": "valley_pi_w",
+      "source": "data/raw/figlib/20200905_ValleyFire_pi-w-mobo-c",
+      "kind": "sequência de imagens (horário do nome do arquivo)",
+      "n_source_images": 75,
+      "frame_interval_s_median": 60.0,
+      "duration_s": 4440.0,
+      "extract_fps_effective": 0.016666666666666666,
+      "extra_rotation_deg": 0,
+      "original_size": [
+        2048,
+        1536
+      ],
+      "output_size": [
+        1280,
+        960
+      ],
+      "max_side": 1280,
+      "format": "JPEG q=95",
+      "n_extracted": 75,
+      "start_time_utc": "2020-09-05T20:45:09.000Z",
+      "timezone": "America/Los_Angeles",
+      "auto_negative": "offset <= -120 s",
+      "n_auto_negative": 39,
+      "n_auto_negative_new_labels": 0
+    },
+    {
+      "video_id": "valley_lp_n",
+      "source": "data/raw/figlib/20200905_ValleyFire_lp-n-mobo-c",
+      "kind": "sequência de imagens (horário do nome do arquivo)",
+      "n_source_images": 73,
+      "frame_interval_s_median": 60.0,
+      "duration_s": 4320.0,
+      "extract_fps_effective": 0.016666666666666666,
+      "extra_rotation_deg": 0,
+      "original_size": [
+        3072,
+        2048
+      ],
+      "output_size": [
+        1280,
+        853
+      ],
+      "max_side": 1280,
+      "format": "JPEG q=95",
+      "n_extracted": 73,
+      "start_time_utc": "2020-09-05T20:47:01.000Z",
+      "timezone": "America/Los_Angeles",
+      "auto_negative": "offset <= -120 s",
+      "n_auto_negative": 39,
+      "n_auto_negative_new_labels": 0
+    },
+    {
+      "video_id": "cranston_hp_n",
+      "source": "data/raw/figlib/20180725_Cranston_hp-n-mobo-c",
+      "kind": "sequência de imagens (horário do nome do arquivo)",
+      "n_source_images": 41,
+      "frame_interval_s_median": 120.0,
+      "duration_s": 4800.0,
+      "extract_fps_effective": 0.008333333333333333,
+      "extra_rotation_deg": 0,
+      "original_size": [
+        2048,
+        1536
+      ],
+      "output_size": [
+        1280,
+        960
+      ],
+      "max_side": 1280,
+      "format": "JPEG q=95",
+      "n_extracted": 41,
+      "start_time_utc": "2018-07-25T18:15:25.000Z",
+      "timezone": "America/Los_Angeles",
+      "auto_negative": "offset <= -120 s",
+      "n_auto_negative": 20,
+      "n_auto_negative_new_labels": 0
+    },
+    {
+      "video_id": "pauma_bh_w",
+      "source": "data/raw/figlib/20190610_Pauma_bh-w-mobo-c",
+      "kind": "sequência de imagens (horário do nome do arquivo)",
+      "n_source_images": 40,
+      "frame_interval_s_median": 120.0,
+      "duration_s": 4680.0,
+      "extract_fps_effective": 0.008333333333333333,
+      "extra_rotation_deg": 0,
+      "original_size": [
+        2048,
+        1536
+      ],
+      "output_size": [
+        1280,
+        960
+      ],
+      "max_side": 1280,
+      "format": "JPEG q=95",
+      "n_extracted": 40,
+      "start_time_utc": "2019-06-10T19:42:16.000Z",
+      "timezone": "America/Los_Angeles",
+      "auto_negative": "offset <= -120 s",
+      "n_auto_negative": 19,
+      "n_auto_negative_new_labels": 0
+    },
+    {
+      "video_id": "fairview_bh_n",
+      "source": "data/raw/figlib/20220905-FairviewFire-bh-n-mobo-c",
+      "kind": "sequência de imagens (horário do nome do arquivo)",
+      "n_source_images": 40,
+      "frame_interval_s_median": 120.0,
+      "duration_s": 4680.0,
+      "extract_fps_effective": 0.008333333333333333,
+      "extra_rotation_deg": 0,
+      "original_size": [
+        3072,
+        2048
+      ],
+      "output_size": [
+        1280,
+        853
+      ],
+      "max_side": 1280,
+      "format": "JPEG q=95",
+      "n_extracted": 40,
+      "start_time_utc": "2022-09-05T22:05:09.000Z",
+      "timezone": "America/Los_Angeles",
+      "auto_negative": "offset <= -120 s",
+      "n_auto_negative": 18,
+      "n_auto_negative_new_labels": 0
+    },
+    {
+      "video_id": "ranch2_wilson_e",
+      "source": "data/raw/figlib/20200813_Ranch2Fire_wilson-e-mobo-c",
+      "kind": "sequência de imagens (horário do nome do arquivo)",
+      "n_source_images": 38,
+      "frame_interval_s_median": 120.0,
+      "duration_s": 4620.0,
+      "extract_fps_effective": 0.008333333333333333,
+      "extra_rotation_deg": 0,
+      "original_size": [
+        3072,
+        2048
+      ],
+      "output_size": [
+        1280,
+        853
+      ],
+      "max_side": 1280,
+      "format": "JPEG q=95",
+      "n_extracted": 38,
+      "start_time_utc": "2020-08-13T21:21:52.000Z",
+      "timezone": "America/Los_Angeles",
+      "auto_negative": "offset <= -120 s",
+      "n_auto_negative": 18,
+      "n_auto_negative_new_labels": 0
+    },
+    {
+      "video_id": "bridge_stgo_e",
+      "source": "data/raw/figlib/20240909_BridgeFire_stgo-e-mobo-c",
+      "kind": "sequência de imagens (horário do nome do arquivo)",
+      "n_source_images": 40,
+      "frame_interval_s_median": 120.0,
+      "duration_s": 4679.0,
+      "extract_fps_effective": 0.008333333333333333,
+      "extra_rotation_deg": 0,
+      "original_size": [
+        3072,
+        2048
+      ],
+      "output_size": [
+        1280,
+        853
+      ],
+      "max_side": 1280,
+      "format": "JPEG q=95",
+      "n_extracted": 40,
+      "start_time_utc": "2024-09-09T19:28:35.000Z",
+      "timezone": "America/Los_Angeles",
+      "auto_negative": "offset <= -120 s",
+      "n_auto_negative": 20,
+      "n_auto_negative_new_labels": 0
+    },
+    {
+      "video_id": "springs_om_n",
+      "source": "data/raw/figlib/20200806_SpringsFire_om-n-mobo-c",
+      "kind": "sequência de imagens (horário do nome do arquivo)",
+      "n_source_images": 33,
+      "frame_interval_s_median": 120.0,
+      "duration_s": 4740.0,
+      "extract_fps_effective": 0.008333333333333333,
+      "extra_rotation_deg": 0,
+      "original_size": [
+        3072,
+        2048
+      ],
+      "output_size": [
+        1280,
+        853
+      ],
+      "max_side": 1280,
+      "format": "JPEG q=95",
+      "n_extracted": 33,
+      "start_time_utc": "2020-08-07T00:55:35.000Z",
+      "timezone": "America/Los_Angeles",
+      "auto_negative": "offset <= -120 s",
+      "n_auto_negative": 13,
+      "n_auto_negative_new_labels": 0
+    },
+    {
+      "video_id": "bobcat_wilson_e",
+      "source": "data/raw/figlib/20200906-BobcatFire-wilson-e-mobo-c",
+      "kind": "sequência de imagens (horário do nome do arquivo)",
+      "n_source_images": 41,
+      "frame_interval_s_median": 120.0,
+      "duration_s": 4800.0,
+      "extract_fps_effective": 0.008333333333333333,
+      "extra_rotation_deg": 0,
+      "original_size": [
+        3072,
+        2048
+      ],
+      "output_size": [
+        1280,
+        853
+      ],
+      "max_side": 1280,
+      "format": "JPEG q=95",
+      "n_extracted": 41,
+      "start_time_utc": "2020-09-06T18:26:52.000Z",
+      "timezone": "America/Los_Angeles",
+      "auto_negative": "offset <= -120 s",
+      "n_auto_negative": 20,
+      "n_auto_negative_new_labels": 0
+    },
+    {
+      "video_id": "holy_sp_s",
+      "source": "data/raw/figlib/20180806_Holy_sp-s-mobo-c",
+      "kind": "sequência de imagens (horário do nome do arquivo)",
+      "n_source_images": 36,
+      "frame_interval_s_median": 120.0,
+      "duration_s": 4740.0,
+      "extract_fps_effective": 0.008333333333333333,
+      "extra_rotation_deg": 0,
+      "original_size": [
+        3072,
+        2048
+      ],
+      "output_size": [
+        1280,
+        853
+      ],
+      "max_side": 1280,
+      "format": "JPEG q=95",
+      "n_extracted": 36,
+      "start_time_utc": "2018-08-06T19:23:30.000Z",
+      "timezone": "America/Los_Angeles",
+      "auto_negative": "offset <= -120 s",
+      "n_auto_negative": 17,
+      "n_auto_negative_new_labels": 0
+    },
+    {
+      "video_id": "bridge_marconi_n",
+      "source": "data/raw/figlib/20240909_BridgeFire_marconi-n-mobo-c",
+      "kind": "sequência de imagens (horário do nome do arquivo)",
+      "n_source_images": 41,
+      "frame_interval_s_median": 120.0,
+      "duration_s": 4800.0,
+      "extract_fps_effective": 0.008333333333333333,
+      "extra_rotation_deg": 0,
+      "original_size": [
+        3072,
+        2048
+      ],
+      "output_size": [
+        1280,
+        853
+      ],
+      "max_side": 1280,
+      "format": "JPEG q=95",
+      "n_extracted": 41,
+      "start_time_utc": "2024-09-09T19:42:38.000Z",
+      "timezone": "America/Los_Angeles",
+      "auto_negative": "offset <= -120 s",
+      "n_auto_negative": 20,
+      "n_auto_negative_new_labels": 0
+    },
+    {
+      "video_id": "palisades_69bravo_e",
+      "source": "data/raw/figlib/20250107_PalisadesFire_69bravo-e-mobo-c",
+      "kind": "sequência de imagens (horário do nome do arquivo)",
+      "n_source_images": 40,
+      "frame_interval_s_median": 120.0,
+      "duration_s": 4679.0,
+      "extract_fps_effective": 0.008333333333333333,
+      "extra_rotation_deg": 0,
+      "original_size": [
+        3072,
+        2048
+      ],
+      "output_size": [
+        1280,
+        853
+      ],
+      "max_side": 1280,
+      "format": "JPEG q=95",
+      "n_extracted": 40,
+      "start_time_utc": "2025-01-07T17:44:02.000Z",
+      "timezone": "America/Los_Angeles",
+      "auto_negative": "offset <= -120 s",
+      "n_auto_negative": 19,
+      "n_auto_negative_new_labels": 0
+    }
+  ]
+}

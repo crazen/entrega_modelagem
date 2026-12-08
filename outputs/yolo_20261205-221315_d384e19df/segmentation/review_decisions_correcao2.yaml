@@ -1,0 +1,21 @@
+revisor: Claude (assistente de IA), a pedido do autor
+data: '2026-12-06'
+criterio: 'segunda correção, depois da nova conferência do autor na janela interativa. (1) A pedido do
+  autor, voltam a rejeitadas quatro máscaras que não são pluma e tinham ficado aceitas: névoa sobre a
+  serra antes da ignição em Lyons Peak (f015, f021, f032) e céu/cúmulos acima da pluma em Los Pinos
+  (f054). (2) San Miguel: nuvem branca ainda encostada no topo (f061, f065, f067, f070), refeitas como
+  na primeira correção (negativos nos pixels brancos do cúmulo + `excluir_branco`). (3) Lyons Peak:
+  pluma cortada (f050 em duas partes; f051 sem a fumaça rala de cima), refeitas com pontos positivos
+  ao longo da coluna. Em Los Pinos f060 e f061 as tentativas com pontos e com `excluir_branco` ficaram
+  piores que a máscara atual (o topo da pluma tem a mesma cor dos cúmulos) e não foram alteradas.'
+decisoes:
+- {seg_id: valley_lp_n_f000015_d1, status: rejected, nota: 'névoa sobre a serra antes da ignição (rejeitada a pedido do autor)'}
+- {seg_id: valley_lp_n_f000021_d1, status: rejected, nota: 'névoa sobre a serra antes da ignição (rejeitada a pedido do autor)'}
+- {seg_id: valley_lp_n_f000032_d1, status: rejected, nota: 'névoa sobre a serra antes da ignição (rejeitada a pedido do autor)'}
+- {seg_id: valley_pi_w_f000054_d1, status: rejected, nota: 'caixa e máscara no céu e nos cúmulos acima da pluma (rejeitada a pedido do autor)'}
+- {seg_id: valley_sm_e_f000061_d1, status: revised, pos: [[452, 399], [393, 352]], neg: [[356, 269], [364, 269]], excluir_branco: [225, 50, 5], nota: sem a nuvem branca do topo}
+- {seg_id: valley_sm_e_f000065_d1, status: revised, pos: [[422, 413], [400, 345]], neg: [[341, 273], [311, 294], [310, 310]], excluir_branco: [225, 50, 5], nota: sem a nuvem branca do topo}
+- {seg_id: valley_sm_e_f000067_d1, status: revised, pos: [[415, 413], [386, 336], [345, 290]], neg: [[345, 241], [303, 264]], excluir_branco: [225, 50, 2], nota: sem a nuvem branca do topo}
+- {seg_id: valley_sm_e_f000070_d1, status: revised, pos: [[423, 416], [396, 350]], neg: [[342, 247], [369, 256]], excluir_branco: [225, 50, 5], nota: sem a nuvem branca do topo}
+- {seg_id: valley_lp_n_f000050_d1, status: revised, pos: [[1105, 400], [1075, 390], [1055, 365], [1050, 340]], neg: [[1120, 340], [1000, 400]], nota: coluna inteira (antes em duas partes)}
+- {seg_id: valley_lp_n_f000051_d1, status: revised, pos: [[1110, 400], [1070, 370], [1030, 345]], neg: [[1130, 320], [1000, 300]], nota: inclui a fumaça rala de cima}

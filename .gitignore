@@ -1,0 +1,48 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# pesos pré-treinados baixados automaticamente
+/*.pt
+models/superres/
+models/**/last.pt
+
+# dados derivados (regeneráveis com `python run.py extract` / `split`)
+data/interim/frames/
+data/dataset/*/images/
+data/dataset/*/labels/
+data/era5/*.nc
+data/era5/*.download
+
+# vídeos originais costumam passar de 100 MB (limite do GitHub): use Git LFS ou link externo
+data/raw/videos/*
+!data/raw/videos/.gitkeep
+
+# saídas volumosas
+outputs/*/superres/images/
+outputs/*/detection_eval/ultralytics_*/
+
+demo_workspace/
+
+# dados de terceiros: NÃO redistribuir (HPWREN: CC BY-NC, "do not redistribute the data").
+# São baixados de novo com `python run.py fetch`. Rótulos (data/labels) e metadados ficam no git.
+data/raw/figlib/*/
+data/external/pyro-sdis/raw/
+data/external/pyro-sdis/images/
+data/external/hpwren/
+models/external/*.pt
+data/labels_pre/
+pluma_colab.zip
+
+# imagens DERIVADAS do HPWREN (galerias, sobreposições, recortes de zoom, comparações de
+# super-resolução, lotes do Ultralytics): mesma licença CC BY-NC, não redistribuir no repositório.
+# Aparecem só no relatório entregue (uso acadêmico, com crédito). Gráficos (PNG) e máscaras binárias ficam no git.
+outputs/**/*.jpg
+models/**/*.jpg
+data/dataset/*/zoom_augment_preview.jpg
+outputs/*/report/RELATORIO.html
+outputs/*/report/RELATORIO.pdf
+
+# caches do Ultralytics dentro dos conjuntos versionados
+*.cache

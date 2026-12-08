@@ -1,0 +1,74 @@
+{
+  "10m": {
+    "centroid_du_px_s": {
+      "compatível": 0,
+      "incompatível": 0,
+      "inconclusivo": 3
+    },
+    "lean_du_px": {
+      "compatível": 1,
+      "incompatível": 0,
+      "inconclusivo": 2
+    }
+  },
+  "100m": {
+    "centroid_du_px_s": {
+      "compatível": 0,
+      "incompatível": 0,
+      "inconclusivo": 3
+    },
+    "lean_du_px": {
+      "compatível": 1,
+      "incompatível": 0,
+      "inconclusivo": 2
+    }
+  },
+  "925hPa": {
+    "centroid_du_px_s": {
+      "compatível": 0,
+      "incompatível": 0,
+      "inconclusivo": 3
+    },
+    "lean_du_px": {
+      "compatível": 1,
+      "incompatível": 0,
+      "inconclusivo": 2
+    }
+  },
+  "850hPa": {
+    "centroid_du_px_s": {
+      "compatível": 1,
+      "incompatível": 0,
+      "inconclusivo": 2
+    },
+    "lean_du_px": {
+      "compatível": 2,
+      "incompatível": 0,
+      "inconclusivo": 1
+    }
+  },
+  "700hPa": {
+    "centroid_du_px_s": {
+      "compatível": 2,
+      "incompatível": 0,
+      "inconclusivo": 1
+    },
+    "lean_du_px": {
+      "compatível": 3,
+      "incompatível": 0,
+      "inconclusivo": 0
+    }
+  },
+  "500hPa": {
+    "centroid_du_px_s": {
+      "compatível": 2,
+      "incompatível": 0,
+      "inconclusivo": 1
+    },
+    "lean_du_px": {
+      "compatível": 2,
+      "incompatível": 1,
+      "inconclusivo": 0
+    }
+  }
+}

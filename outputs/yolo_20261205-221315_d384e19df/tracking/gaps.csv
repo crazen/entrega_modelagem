@@ -1,0 +1,5 @@
+first_missing_s,prev_obs_s,n_frames,reasons,last_missing_s,next_obs_s,interval_s,edge,long_gap,video_id
+0.0,,50,"máscara rejeitada,sem detecção",2940.0,3000.0,,True,False,valley_lp_n
+0.0,,55,"máscara rejeitada,sem detecção",3240.0,3300.0,,True,False,valley_pi_w
+3900.0,3840.0,10,"máscara rejeitada,sem detecção",4440.0,,,True,False,valley_pi_w
+0.0,,49,"máscara rejeitada,sem detecção",2880.0,2940.0,,True,False,valley_sm_e

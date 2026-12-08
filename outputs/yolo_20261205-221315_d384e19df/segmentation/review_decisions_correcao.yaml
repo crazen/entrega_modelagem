@@ -1,0 +1,87 @@
+revisor: Claude (assistente de IA), a pedido do autor
+data: '2026-12-06'
+criterio: 'correção pedida pelo autor depois de conferir as máscaras na janela interativa: máscaras
+  que invadiam a faixa de cúmulos (Los Pinos), que grudavam a nuvem branca no topo da pluma (San
+  Miguel) ou que pegavam a faixa escura do horizonte. Cada máscara foi refeita com a mesma caixa
+  + pontos positivos na coluna/corpo da pluma e negativos nas nuvens, no céu e no horizonte, e
+  conferida em recorte ampliado com grade. Em San Miguel os negativos ficam sobre os pixels brancos
+  do cúmulo que encosta na máscara (V >= 235, S <= 45) e `excluir_branco` remove o que sobrar do
+  cúmulo. Los Pinos f055, f057 e f058, rejeitadas na primeira revisão por invadirem os cúmulos,
+  passam a ter máscara útil. Continuam rejeitadas as caixas sem pluma (f054 e f067 de Los Pinos,
+  torre/nuvens em San Miguel, névoa em Lyons Peak).'
+decisoes:
+- seg_id: valley_pi_w_f000055_d1
+  status: revised
+  pos: [[805, 480], [800, 430], [785, 395]]
+  neg: [[860, 320], [760, 330], [720, 360], [875, 440]]
+  nota: refeita sem a faixa de cúmulos
+- seg_id: valley_pi_w_f000056_d1
+  status: revised
+  pos: [[815, 470], [800, 410]]
+  neg: [[775, 335], [835, 320], [870, 420]]
+  nota: topo sem a borda do cúmulo
+- seg_id: valley_pi_w_f000057_d1
+  status: revised
+  pos: [[825, 410], [828, 455], [815, 380]]
+  neg: [[745, 345], [700, 330], [860, 300], [790, 474], [750, 470], [710, 468]]
+  nota: refeita sem os cúmulos e sem a faixa escura do horizonte
+- seg_id: valley_pi_w_f000058_d1
+  status: revised
+  pos: [[810, 470], [805, 420], [790, 370]]
+  neg: [[700, 320], [870, 300], [640, 310], [880, 390]]
+  nota: refeita sem a faixa de cúmulos
+- seg_id: valley_pi_w_f000059_d1
+  status: revised
+  pos: [[800, 470], [795, 420], [790, 360]]
+  neg: [[720, 330], [860, 310], [740, 300]]
+  nota: topo sem os cúmulos
+- seg_id: valley_pi_w_f000062_d1
+  status: revised
+  pos: [[835, 470], [820, 420], [810, 370]]
+  neg: [[650, 300], [720, 320], [900, 300], [870, 400]]
+  nota: refeita sem a faixa de cúmulos
+- seg_id: valley_pi_w_f000063_d1
+  status: revised
+  pos: [[790, 470], [780, 400], [790, 340]]
+  neg: [[700, 340], [850, 360], [875, 340], [880, 280]]
+  nota: sem os cúmulos dos dois lados
+- seg_id: valley_pi_w_f000064_d1
+  status: revised
+  pos: [[795, 470], [770, 400], [790, 300]]
+  neg: [[870, 300], [660, 320], [845, 365]]
+  nota: sem o pedaço de cúmulo à direita
+- seg_id: valley_pi_w_f000068_d1
+  status: revised
+  pos: [[840, 470], [825, 420], [815, 370]]
+  neg: [[600, 330], [650, 320], [700, 330], [745, 325], [920, 320], [885, 300], [650, 430], [900, 430]]
+  nota: caixa grande; máscara restrita à coluna e ao corpo da pluma
+- seg_id: valley_sm_e_f000062_d1
+  status: revised
+  pos: [[430, 430], [400, 350]]
+  neg: [[347, 266]]
+  excluir_branco: [225, 50, 5]
+  nota: sem a nuvem branca do topo
+- seg_id: valley_sm_e_f000063_d1
+  status: revised
+  pos: [[425, 430], [380, 340]]
+  neg: [[327, 260], [357, 269], [311, 294], [310, 310]]
+  excluir_branco: [225, 50, 5]
+  nota: sem a nuvem branca do topo
+- seg_id: valley_sm_e_f000064_d1
+  status: revised
+  pos: [[420, 430], [370, 330]]
+  neg: [[326, 264], [311, 294], [310, 309]]
+  excluir_branco: [225, 50, 5]
+  nota: sem a nuvem branca do topo
+- seg_id: valley_sm_e_f000066_d1
+  status: revised
+  pos: [[400, 420], [360, 330]]
+  neg: [[361, 251], [325, 269]]
+  excluir_branco: [225, 50, 5]
+  nota: sem a nuvem branca do topo
+- seg_id: valley_sm_e_f000068_d1
+  status: revised
+  pos: [[420, 420], [360, 320]]
+  neg: [[323, 234], [281, 257], [361, 251], [311, 294], [310, 309]]
+  excluir_branco: [225, 50, 5]
+  nota: sem a nuvem branca do topo

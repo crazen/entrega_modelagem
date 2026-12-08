@@ -1,0 +1,620 @@
+{
+  "valley_lp_n": {
+    "camera_azimuth_deg": 43.30980898578218,
+    "azimuth_uncertainty_deg": 6.002229728451902,
+    "azimuth_source": "rumo câmera→fonte (coordenadas)",
+    "image_right_azimuth_deg": 133.30980898578218,
+    "image_left_azimuth_deg": 313.3098089857822,
+    "levels": {
+      "10m": {
+        "u_ms": -0.9054575692022275,
+        "v_ms": -0.6527249273628538,
+        "speed_ms": 1.116200358549687,
+        "dir_from_deg": 54.212975582726756,
+        "dir_to_deg": 234.21297558272676,
+        "w_lat_ms": -0.21112897763337724,
+        "w_los_ms": -1.0960510002869093,
+        "lateral_fraction": 0.18914971314621645,
+        "w_lat_range_az_unc": [
+          -0.3245824790115863,
+          -0.09536058499865879
+        ],
+        "w_lat_range_time": [
+          -0.2517273122456807,
+          -0.1705306430210738
+        ],
+        "expected_sign": 0,
+        "robust": false
+      },
+      "100m": {
+        "u_ms": -1.6814618988829775,
+        "v_ms": -0.9924473030646206,
+        "speed_ms": 1.9525024370677204,
+        "dir_from_deg": 59.44967024100907,
+        "dir_to_deg": 239.44967024100907,
+        "w_lat_ms": -0.5427625043786869,
+        "w_los_ms": -1.875546488519003,
+        "lateral_fraction": 0.2779830099437985,
+        "w_lat_range_az_unc": [
+          -0.7359075675119803,
+          -0.34366640510705226
+        ],
+        "w_lat_range_time": [
+          -0.5860720636188528,
+          -0.499452945138521
+        ],
+        "expected_sign": 0,
+        "robust": false
+      },
+      "925hPa": {
+        "u_ms": -1.205493766638982,
+        "v_ms": -0.990509461247639,
+        "speed_ms": 1.5602321026778447,
+        "dir_from_deg": 50.59132471124593,
+        "dir_to_deg": 230.59132471124593,
+        "w_lat_ms": -0.19775100232628418,
+        "w_los_ms": -1.5476494290715448,
+        "lateral_fraction": 0.12674460548971003,
+        "w_lat_range_az_unc": [
+          -0.358500211997973,
+          -0.03483358215415888
+        ],
+        "w_lat_range_time": [
+          -0.2515770532650474,
+          -0.14392495138752082
+        ],
+        "expected_sign": 0,
+        "robust": false
+      },
+      "850hPa": {
+        "u_ms": -5.512807742114736,
+        "v_ms": -2.0895975125238784,
+        "speed_ms": 5.895546367035557,
+        "dir_from_deg": 69.24108007503384,
+        "dir_to_deg": 249.24108007503384,
+        "w_lat_ms": -2.5780793124720156,
+        "w_los_ms": -5.301978312334932,
+        "lateral_fraction": 0.4372926870505379,
+        "w_lat_range_az_unc": [
+          -3.118358681963234,
+          -2.009532988222025
+        ],
+        "w_lat_range_time": [
+          -2.6761052498923594,
+          -2.480053375051673
+        ],
+        "expected_sign": -1,
+        "robust": true
+      },
+      "700hPa": {
+        "u_ms": -10.006336055504624,
+        "v_ms": -0.5113204979662732,
+        "speed_ms": 10.01939169347782,
+        "dir_from_deg": 87.07474876167646,
+        "dir_to_deg": 267.07474876167646,
+        "w_lat_ms": -6.930427135604124,
+        "w_los_ms": -7.235840630183498,
+        "lateral_fraction": 0.6917013874320859,
+        "w_lat_range_az_unc": [
+          -7.64906468260694,
+          -6.135801984436702
+        ],
+        "w_lat_range_time": [
+          -7.042084027420164,
+          -6.818770243788087
+        ],
+        "expected_sign": -1,
+        "robust": true
+      },
+      "500hPa": {
+        "u_ms": -8.407642984796576,
+        "v_ms": 6.5069100685667,
+        "speed_ms": 10.631478693023553,
+        "dir_from_deg": 127.73729012978009,
+        "dir_to_deg": 307.7372901297801,
+        "w_lat_ms": -10.581235279624655,
+        "w_los_ms": -1.0323754924640118,
+        "lateral_fraction": 0.9952740898185811,
+        "w_lat_range_az_unc": [
+          -10.631179694487837,
+          -10.415274535281572
+        ],
+        "w_lat_range_time": [
+          -11.059615440445032,
+          -10.102855118804278
+        ],
+        "expected_sign": -1,
+        "robust": true
+      }
+    },
+    "observed": {
+      "centroid_du_px_s": {
+        "n": 22,
+        "mean": -0.23437571318942324,
+        "median": -0.16713697241296852,
+        "frac_positive": 0.18181818181818182,
+        "ci95_mean": [
+          -0.3944577208770006,
+          -0.10577417820987178
+        ],
+        "sign": -1
+      },
+      "lean_du_px": {
+        "n": 23,
+        "mean": -160.33900353434515,
+        "median": -138.26224217510457,
+        "frac_positive": 0.0,
+        "ci95_mean": [
+          -194.83010664158147,
+          -127.75304178153944
+        ],
+        "sign": -1
+      },
+      "tilt_from_vertical_deg": {
+        "n": 23,
+        "mean": -55.27784205988777,
+        "median": -56.793751904410385,
+        "frac_positive": 0.0,
+        "ci95_mean": [
+          -58.27786596833595,
+          -52.30453379195676
+        ],
+        "sign": -1
+      }
+    },
+    "verdicts": {
+      "10m": {
+        "centroid_du_px_s": "inconclusivo (vento quase na linha de visada ou sinal sensível ao azimute)",
+        "lean_du_px": "inconclusivo (vento quase na linha de visada ou sinal sensível ao azimute)",
+        "frame_sign_agreement": 0.7894736842105263
+      },
+      "100m": {
+        "centroid_du_px_s": "inconclusivo (vento quase na linha de visada ou sinal sensível ao azimute)",
+        "lean_du_px": "inconclusivo (vento quase na linha de visada ou sinal sensível ao azimute)",
+        "frame_sign_agreement": 0.7894736842105263
+      },
+      "925hPa": {
+        "centroid_du_px_s": "inconclusivo (vento quase na linha de visada ou sinal sensível ao azimute)",
+        "lean_du_px": "inconclusivo (vento quase na linha de visada ou sinal sensível ao azimute)",
+        "frame_sign_agreement": 0.7894736842105263
+      },
+      "850hPa": {
+        "centroid_du_px_s": "compatível",
+        "lean_du_px": "compatível",
+        "frame_sign_agreement": 0.7894736842105263
+      },
+      "700hPa": {
+        "centroid_du_px_s": "compatível",
+        "lean_du_px": "compatível",
+        "frame_sign_agreement": 0.7894736842105263
+      },
+      "500hPa": {
+        "centroid_du_px_s": "compatível",
+        "lean_du_px": "compatível",
+        "frame_sign_agreement": 0.7894736842105263
+      }
+    },
+    "geometry_check": {
+      "azimuth_from_pixel_deg": 37.436197171016744,
+      "azimuth_from_coordinates_deg": 43.30980898578218,
+      "difference_deg": -5.8736118147654395,
+      "method": "pinhole: az = eixo + atan((u/W - 0.5)·2·tan(HFOV/2)); sem correção de distorção da lente",
+      "axis_azimuth_deg": 0,
+      "hfov_deg": 90
+    },
+    "observed_lean_azimuth_deg": 313.3098089857822,
+    "notes": "Δu em px/s (imagem); w_lat em m/s (ERA5). Somente sinais/direções são comparáveis sem calibração da câmera. Nenhuma trajetória é prevista."
+  },
+  "valley_pi_w": {
+    "camera_azimuth_deg": 287.77948235091867,
+    "azimuth_uncertainty_deg": 5.2137705797251614,
+    "azimuth_source": "rumo câmera→fonte (coordenadas)",
+    "image_right_azimuth_deg": 17.77948235091867,
+    "image_left_azimuth_deg": 197.77948235091867,
+    "levels": {
+      "10m": {
+        "u_ms": -0.9197317365974003,
+        "v_ms": -0.6497525564530925,
+        "speed_ms": 1.1260927368213502,
+        "dir_from_deg": 54.76036987187172,
+        "dir_to_deg": 234.76036987187172,
+        "w_lat_ms": -0.8995636612773215,
+        "w_los_ms": 0.6773994916082675,
+        "lateral_fraction": 0.7988362164705386,
+        "w_lat_range_az_unc": [
+          -0.9573983943703746,
+          -0.8342851954855927
+        ],
+        "w_lat_range_time": [
+          -0.9016064009067036,
+          -0.8975209216479392
+        ],
+        "expected_sign": -1,
+        "robust": true
+      },
+      "100m": {
+        "u_ms": -1.695539967171851,
+        "v_ms": -0.9880571879644613,
+        "speed_ms": 1.962425230923553,
+        "dir_from_deg": 59.768978614418074,
+        "dir_to_deg": 239.76897861441807,
+        "w_lat_ms": -1.4586068584592033,
+        "w_los_ms": 1.3128514079746927,
+        "lateral_fraction": 0.7432674812139245,
+        "w_lat_range_az_unc": [
+          -1.5718733412890777,
+          -1.3332706577936748
+        ],
+        "w_lat_range_time": [
+          -1.458765063932272,
+          -1.4584486529861351
+        ],
+        "expected_sign": -1,
+        "robust": true
+      },
+      "925hPa": {
+        "u_ms": -1.2187926125066348,
+        "v_ms": -0.9806003897277622,
+        "speed_ms": 1.5642993820349695,
+        "dir_from_deg": 51.180989943215195,
+        "dir_to_deg": 231.18098994321517,
+        "w_lat_ms": -1.305929338055011,
+        "w_los_ms": 0.861151044034778,
+        "lateral_fraction": 0.8348333784778145,
+        "w_lat_range_az_unc": [
+          -1.3787806268107266,
+          -1.222271711366484
+        ],
+        "w_lat_range_time": [
+          -1.313113666808139,
+          -1.2987450093018829
+        ],
+        "expected_sign": -1,
+        "robust": true
+      },
+      "850hPa": {
+        "u_ms": -5.516161313580333,
+        "v_ms": -2.0494168616806943,
+        "speed_ms": 5.88456838777335,
+        "dir_from_deg": 69.61848135265143,
+        "dir_to_deg": 249.61848135265143,
+        "w_lat_ms": -3.6359179831611517,
+        "w_los_ms": 4.626904530040228,
+        "lateral_fraction": 0.6178733500175939,
+        "w_lat_range_az_unc": [
+          -4.041330435319962,
+          -3.200418942641793
+        ],
+        "w_lat_range_time": [
+          -3.6856909423393756,
+          -3.5861450239829287
+        ],
+        "expected_sign": -1,
+        "robust": true
+      },
+      "700hPa": {
+        "u_ms": -10.004587324443296,
+        "v_ms": -0.4596452819103101,
+        "speed_ms": 10.015140603985243,
+        "dir_from_deg": 87.36948387022045,
+        "dir_to_deg": 267.36948387022045,
+        "w_lat_ms": -3.4926361049432746,
+        "w_los_ms": 9.386401565884583,
+        "lateral_fraction": 0.3487356037271687,
+        "w_lat_range_az_unc": [
+          -4.331146056697492,
+          -2.6252251974278766
+        ],
+        "w_lat_range_time": [
+          -3.5591217716073777,
+          -3.4261504382791723
+        ],
+        "expected_sign": -1,
+        "robust": true
+      },
+      "500hPa": {
+        "u_ms": -8.369494473648562,
+        "v_ms": 6.333930148687484,
+        "speed_ms": 10.496052061269802,
+        "dir_from_deg": 127.11798657709619,
+        "dir_to_deg": 307.1179865770962,
+        "w_lat_ms": 3.47575269749153,
+        "w_los_ms": 9.903850365325923,
+        "lateral_fraction": 0.3311485763601516,
+        "w_lat_range_az_unc": [
+          2.5613900723257035,
+          4.361354074153732
+        ],
+        "w_lat_range_time": [
+          3.271155013221684,
+          3.680350381761377
+        ],
+        "expected_sign": 1,
+        "robust": true
+      }
+    },
+    "observed": {
+      "centroid_du_px_s": {
+        "n": 9,
+        "mean": -0.047305259591061494,
+        "median": -0.0263102803917756,
+        "frac_positive": 0.2222222222222222,
+        "ci95_mean": [
+          -0.16767211042794838,
+          0.05998117565018468
+        ],
+        "sign": 0
+      },
+      "lean_du_px": {
+        "n": 10,
+        "mean": -13.32116170040016,
+        "median": -14.93112658334968,
+        "frac_positive": 0.2,
+        "ci95_mean": [
+          -22.80813625876709,
+          -3.6708761072717837
+        ],
+        "sign": -1
+      },
+      "tilt_from_vertical_deg": {
+        "n": 10,
+        "mean": -10.742171385797652,
+        "median": -11.935537091635858,
+        "frac_positive": 0.3,
+        "ci95_mean": [
+          -21.266461704274427,
+          0.25275817355559294
+        ],
+        "sign": 0
+      }
+    },
+    "verdicts": {
+      "10m": {
+        "centroid_du_px_s": "inconclusivo (sem deslocamento/inclinação lateral significativa)",
+        "lean_du_px": "compatível",
+        "frame_sign_agreement": 0.7142857142857143
+      },
+      "100m": {
+        "centroid_du_px_s": "inconclusivo (sem deslocamento/inclinação lateral significativa)",
+        "lean_du_px": "compatível",
+        "frame_sign_agreement": 0.7142857142857143
+      },
+      "925hPa": {
+        "centroid_du_px_s": "inconclusivo (sem deslocamento/inclinação lateral significativa)",
+        "lean_du_px": "compatível",
+        "frame_sign_agreement": 0.7142857142857143
+      },
+      "850hPa": {
+        "centroid_du_px_s": "inconclusivo (sem deslocamento/inclinação lateral significativa)",
+        "lean_du_px": "compatível",
+        "frame_sign_agreement": 0.7142857142857143
+      },
+      "700hPa": {
+        "centroid_du_px_s": "inconclusivo (sem deslocamento/inclinação lateral significativa)",
+        "lean_du_px": "compatível",
+        "frame_sign_agreement": 0.7142857142857143
+      },
+      "500hPa": {
+        "centroid_du_px_s": "inconclusivo (sem deslocamento/inclinação lateral significativa)",
+        "lean_du_px": "incompatível",
+        "frame_sign_agreement": 0.2857142857142857
+      }
+    },
+    "geometry_check": {
+      "azimuth_from_pixel_deg": 286.5523464318142,
+      "azimuth_from_coordinates_deg": 287.77948235091867,
+      "difference_deg": -1.2271359191044553,
+      "method": "pinhole: az = eixo + atan((u/W - 0.5)·2·tan(HFOV/2)); sem correção de distorção da lente",
+      "axis_azimuth_deg": 270,
+      "hfov_deg": 90
+    },
+    "observed_lean_azimuth_deg": 197.77948235091867,
+    "notes": "Δu em px/s (imagem); w_lat em m/s (ERA5). Somente sinais/direções são comparáveis sem calibração da câmera. Nenhuma trajetória é prevista."
+  },
+  "valley_sm_e": {
+    "camera_azimuth_deg": 71.37341587604578,
+    "azimuth_uncertainty_deg": 2.4555918291795744,
+    "azimuth_source": "rumo câmera→fonte (coordenadas)",
+    "image_right_azimuth_deg": 161.37341587604578,
+    "image_left_azimuth_deg": 341.3734158760458,
+    "levels": {
+      "10m": {
+        "u_ms": -0.9013590458907423,
+        "v_ms": -0.6535783803963497,
+        "speed_ms": 1.1133790140516324,
+        "dir_from_deg": 54.05401041853736,
+        "dir_to_deg": 234.05401041853733,
+        "w_lat_ms": 0.3314509552519772,
+        "w_los_ms": -1.0628984397359593,
+        "lateral_fraction": 0.2976982241167035,
+        "w_lat_range_az_unc": [
+          0.28560666401631335,
+          0.37668652323512647
+        ],
+        "w_lat_range_time": [
+          0.30844711605351327,
+          0.35445479445044104
+        ],
+        "expected_sign": 0,
+        "robust": false
+      },
+      "100m": {
+        "u_ms": -1.6774196812554791,
+        "v_ms": -0.9937078311626862,
+        "speed_ms": 1.9496645969954123,
+        "dir_from_deg": 59.35738801017828,
+        "dir_to_deg": 239.35738801017825,
+        "w_lat_ms": 0.4058915260682292,
+        "w_los_ms": -1.9069462786988225,
+        "lateral_fraction": 0.2081853087416883,
+        "w_lat_range_az_unc": [
+          0.32381561209786147,
+          0.4872220036293744
+        ],
+        "w_lat_range_time": [
+          0.3788929587404495,
+          0.4328900933960087
+        ],
+        "expected_sign": 0,
+        "robust": false
+      },
+      "925hPa": {
+        "u_ms": -1.2016752861423294,
+        "v_ms": -0.9933546401988909,
+        "speed_ms": 1.5590949087627466,
+        "dir_from_deg": 50.421452462590594,
+        "dir_to_deg": 230.42145246259057,
+        "w_lat_ms": 0.5575091291818287,
+        "w_los_ms": -1.4560084152946495,
+        "lateral_fraction": 0.3575851130347492,
+        "w_lat_range_az_unc": [
+          0.49461444149872974,
+          0.6193799285187191
+        ],
+        "w_lat_range_time": [
+          0.5149757837201693,
+          0.600042474643488
+        ],
+        "expected_sign": 0,
+        "robust": false
+      },
+      "850hPa": {
+        "u_ms": -5.511844835456299,
+        "v_ms": -2.101134531082813,
+        "speed_ms": 5.8987456130820615,
+        "dir_from_deg": 69.13297849185255,
+        "dir_to_deg": 249.13297849185253,
+        "w_lat_ms": 0.2305999262523224,
+        "w_los_ms": -5.894236463009207,
+        "lateral_fraction": 0.0390930447552959,
+        "w_lat_range_az_unc": [
+          -0.022150642971515477,
+          0.4829269892683383
+        ],
+        "w_lat_range_time": [
+          0.10850739665886766,
+          0.35269245584577646
+        ],
+        "expected_sign": 0,
+        "robust": false
+      },
+      "700hPa": {
+        "u_ms": -10.006838166403424,
+        "v_ms": -0.5261579362397675,
+        "speed_ms": 10.020661268721557,
+        "dir_from_deg": 86.99016881497784,
+        "dir_to_deg": 266.99016881497784,
+        "w_lat_ms": -2.6975763632979963,
+        "w_los_ms": -9.650737486152668,
+        "lateral_fraction": 0.2692014320170863,
+        "w_lat_range_az_unc": [
+          -3.108585523453143,
+          -2.281612993683637
+        ],
+        "w_lat_range_time": [
+          -2.8485578644406773,
+          -2.5465948621553136
+        ],
+        "expected_sign": -1,
+        "robust": true
+      },
+      "500hPa": {
+        "u_ms": -8.418596517700458,
+        "v_ms": 6.5565775703142,
+        "speed_ms": 10.67058933533596,
+        "dir_from_deg": 127.91219825448434,
+        "dir_to_deg": 307.91219825448434,
+        "w_lat_ms": -8.902037602249036,
+        "w_los_ms": -5.883468644560773,
+        "lateral_fraction": 0.8342592262237744,
+        "w_lat_range_az_unc": [
+          -9.14594059242073,
+          -8.641785655474907
+        ],
+        "w_lat_range_time": [
+          -9.451272486873284,
+          -8.352802717624789
+        ],
+        "expected_sign": -1,
+        "robust": true
+      }
+    },
+    "observed": {
+      "centroid_du_px_s": {
+        "n": 21,
+        "mean": -0.03294165322833663,
+        "median": -0.050512167555694036,
+        "frac_positive": 0.23809523809523808,
+        "ci95_mean": [
+          -0.05459543495293115,
+          -0.010468177519150912
+        ],
+        "sign": -1
+      },
+      "lean_du_px": {
+        "n": 22,
+        "mean": -34.978172921460065,
+        "median": -39.9788203560048,
+        "frac_positive": 0.0,
+        "ci95_mean": [
+          -41.47015948357143,
+          -28.21316762605692
+        ],
+        "sign": -1
+      },
+      "tilt_from_vertical_deg": {
+        "n": 22,
+        "mean": -35.37620983731436,
+        "median": -32.43353018800158,
+        "frac_positive": 0.0,
+        "ci95_mean": [
+          -41.0843146605009,
+          -29.53810739879268
+        ],
+        "sign": -1
+      }
+    },
+    "verdicts": {
+      "10m": {
+        "centroid_du_px_s": "inconclusivo (vento quase na linha de visada ou sinal sensível ao azimute)",
+        "lean_du_px": "inconclusivo (vento quase na linha de visada ou sinal sensível ao azimute)",
+        "frame_sign_agreement": 0.2631578947368421
+      },
+      "100m": {
+        "centroid_du_px_s": "inconclusivo (vento quase na linha de visada ou sinal sensível ao azimute)",
+        "lean_du_px": "inconclusivo (vento quase na linha de visada ou sinal sensível ao azimute)",
+        "frame_sign_agreement": 0.2631578947368421
+      },
+      "925hPa": {
+        "centroid_du_px_s": "inconclusivo (vento quase na linha de visada ou sinal sensível ao azimute)",
+        "lean_du_px": "inconclusivo (vento quase na linha de visada ou sinal sensível ao azimute)",
+        "frame_sign_agreement": 0.2631578947368421
+      },
+      "850hPa": {
+        "centroid_du_px_s": "inconclusivo (vento quase na linha de visada ou sinal sensível ao azimute)",
+        "lean_du_px": "inconclusivo (vento quase na linha de visada ou sinal sensível ao azimute)",
+        "frame_sign_agreement": 0.2631578947368421
+      },
+      "700hPa": {
+        "centroid_du_px_s": "compatível",
+        "lean_du_px": "compatível",
+        "frame_sign_agreement": 0.7368421052631579
+      },
+      "500hPa": {
+        "centroid_du_px_s": "compatível",
+        "lean_du_px": "compatível",
+        "frame_sign_agreement": 0.7368421052631579
+      }
+    },
+    "geometry_check": {
+      "azimuth_from_pixel_deg": 73.26855933621601,
+      "azimuth_from_coordinates_deg": 71.37341587604578,
+      "difference_deg": 1.8951434601702317,
+      "method": "pinhole: az = eixo + atan((u/W - 0.5)·2·tan(HFOV/2)); sem correção de distorção da lente",
+      "axis_azimuth_deg": 90,
+      "hfov_deg": 90
+    },
+    "observed_lean_azimuth_deg": 341.3734158760458,
+    "notes": "Δu em px/s (imagem); w_lat em m/s (ERA5). Somente sinais/direções são comparáveis sem calibração da câmera. Nenhuma trajetória é prevista."
+  }
+}

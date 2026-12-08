@@ -1,0 +1,51 @@
+# =============================================================================
+# MODELO para um vídeo gravado por você (celular/câmera). Copie o bloco abaixo
+# para data/metadata/videos.yaml e preencha. Datas/horas SEMPRE entre aspas.
+# Coordenadas em graus decimais (WGS84).
+# =============================================================================
+videos:
+  - id: video01                       # identificador curto, sem espaços
+    file: data/raw/videos/video01.mp4 # caminho relativo à raiz do projeto
+    role: plume                       # plume (contém pluma) | negative (só nuvens/névoa etc.)
+
+    # --- origem e captura -----------------------------------------------------
+    source: "Gravado pelo autor"
+    camera: "Modelo do celular/câmera, lente principal"
+    resolution: "1920x1080"           # conferido automaticamente na extração
+    capture_conditions:
+      illumination: "sol direto"      # sol direto | nublado | contraluz | entardecer ...
+      sky: "céu limpo"                # céu limpo | parcialmente nublado | encoberto
+      background: "céu"               # céu | céu e prédios | vegetação ...
+      plume_color: "branca"           # branca | cinza | escura
+      tripod: true                    # câmera fixa? (importante para Δc)
+      zoom: "1x"
+    notes: ""
+
+    # --- tempo ----------------------------------------------------------------
+    # Horário do PRIMEIRO quadro. Use o relógio do celular/propriedades do arquivo.
+    start_time_local: "2026-11-28 17:30:00"
+    timezone: "America/Sao_Paulo"     # fuso original (IANA)
+    time_reference: "relógio do celular sincronizado pela rede"
+    time_uncertainty_s: 5
+    # start_time_utc: "2026-11-28T20:30:00Z"   # alternativa: informe direto em UTC
+
+    # --- geolocalização ----------------------------------------------------------
+    camera_lat: -21.7600
+    camera_lon: -43.3500
+    location_uncertainty_m: 10        # GPS do celular costuma ter 5–20 m
+    # Local aproximado da fonte da pluma (melhor ponto para o ERA5 e para o azimute)
+    target_lat: null
+    target_lon: null
+    target_uncertainty_m: 300
+    # Direção para onde a câmera aponta (0 = Norte, 90 = Leste). Use a bússola do
+    # celular. Se ficar null e target_lat/lon existirem, é calculado pelo rumo.
+    camera_azimuth_deg: 90
+    azimuth_uncertainty_deg: 15
+    camera_elevation_deg: 5           # inclinação para cima (graus)
+
+    # --- opcionais (conversão aproximada para metros) ---------------------------
+    hfov_deg: null                    # campo de visão horizontal da câmera
+    distance_m_estimate: null         # distância câmera → pluma
+    distance_uncertainty_m: null
+    source_px: null                   # [u, v] pixel da base/fonte da pluma (opcional)
+    rotate: 0                         # rotação extra (0/90/180/270) se o vídeo ficou deitado

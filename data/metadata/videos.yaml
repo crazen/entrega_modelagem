@@ -1,0 +1,408 @@
+# =============================================================================
+# Metadados das sequências usadas (seções 3.1 e 3.2 do enunciado)
+#
+# Fonte das imagens: HPWREN Fire Ignition images Library (FIgLib), UC San Diego.
+#   https://www.hpwren.ucsd.edu/FIgLib/  — licença CC BY-NC 4.0.
+#   "Data courtesy of HPWREN, University of California San Diego
+#    (https://www.hpwren.ucsd.edu/)."
+# Câmeras: fixas (Mobotix, sem pan/tilt/zoom), em topos de montanha; 1 imagem a
+#   cada ~60 s, de 40 min antes a ~40 min depois do aparecimento visível da fumaça.
+# Horário: epoch UNIX (UTC) no nome de cada arquivo -> sem estimativa de relógio
+#   (incerteza adotada: 1 s). O fuso original é America/Los_Angeles (PDT, UTC-7).
+# Posição das câmeras: cadastro oficial HPWREN (https://www.hpwren.ucsd.edu/cameras/sites.js),
+#   conferido por `python run.py fetch sites`. Azimute nominal do eixo óptico e
+#   campo de visão (HFOV 90°) também vêm desse cadastro; a calibração atual indica
+#   desvios de até ~3.5° (yaw), e as câmeras de 2020 podem ter sido reapontadas
+#   desde então -> incerteza adotada de 5° para o eixo.
+# `group`: unidade de divisão treino/val/teste. As 3 vistas do Valley Fire formam
+#   UM grupo (mesmo evento e data) e vão inteiras para o teste. Os sítios de câmera
+#   do teste (Lyons Peak, San Miguel, Los Pinos) não aparecem no treino.
+# `frame_step`: baixa 1 a cada N imagens (sequências de treino: N=2).
+# `auto_negative_before_ignition`: imagens com offset <= -120 s (>= 2 min ANTES
+#   do aparecimento visível, segundo o FIgLib) recebem rótulo vazio automaticamente;
+#   o quadro imediatamente anterior fica para anotação manual.
+# =============================================================================
+videos:
+  # ---------------------------------------------------------------------------
+  # TESTE / ANÁLISE — Valley Fire, 05/09/2020, Japatul Valley (San Diego County)
+  # Fonte da pluma: ponto de origem publicado pela Cal Fire
+  #   (https://www.fire.ca.gov/incidents/2020/9/5/valley-fire): 32.765615, -116.692705
+  #   (Japatul Rd x Carveacre Rd, SE de Alpine). Incerteza adotada 1000 m: o ponto é
+  #   a origem; nos 35 min observados a frente do fogo e a base da pluma se deslocam.
+  # ---------------------------------------------------------------------------
+  - id: valley_sm_e
+    file: data/raw/figlib/20200905_ValleyFire_sm-e-mobo-c
+    figlib_sequence: 20200905_ValleyFire_sm-e-mobo-c
+    hpwren_camera: sm-e-mobo-c
+    group: valley2020
+    role: plume
+    analyze: true
+    auto_negative_before_ignition: true
+    frame_step: 1
+    source: "HPWREN FIgLib (UC San Diego), CC BY-NC 4.0"
+    camera: "HPWREN San Miguel (west of Jamul), câmera fixa leste, Mobotix, sensor colorido"
+    resolution: "3072x2048"
+    capture_conditions:
+      illumination: "sol de tarde, luz lateral"
+      sky: "parcialmente nublado (cúmulos)"
+      background: "céu e montanhas"
+      plume_color: "cinza a branca (pirocúmulo no topo)"
+      tripod: true
+      zoom: "fixo (grande-angular ~90°)"
+      distance: "~24 km"
+    notes: "Pluma inteira visível, sem chamas. Torres e antenas no primeiro plano. Cúmulos naturais no mesmo quadro (confusores)."
+    start_time_utc: "2020-09-05T20:49:29Z"
+    timezone: "America/Los_Angeles"
+    time_reference: "epoch UNIX no nome do arquivo (relógio do servidor HPWREN)"
+    time_uncertainty_s: 1
+    camera_lat: 32.69686
+    camera_lon: -116.93612
+    camera_elev_m: 773
+    location_uncertainty_m: 30
+    target_lat: 32.765615
+    target_lon: -116.692705
+    target_uncertainty_m: 1000
+    camera_axis_azimuth_deg: 90
+    azimuth_uncertainty_deg: 5
+    camera_azimuth_deg: null          # a linha de visada vem do rumo câmera -> fonte (71.4°)
+    camera_elevation_deg: 0
+    hfov_deg: 90
+    distance_m_estimate: 24018
+    distance_uncertainty_m: 1500
+    source_px: null
+    rotate: 0
+
+  - id: valley_pi_w
+    file: data/raw/figlib/20200905_ValleyFire_pi-w-mobo-c
+    figlib_sequence: 20200905_ValleyFire_pi-w-mobo-c
+    hpwren_camera: pi-w-mobo-c
+    group: valley2020
+    role: plume
+    analyze: true
+    auto_negative_before_ignition: true
+    frame_step: 1
+    source: "HPWREN FIgLib (UC San Diego), CC BY-NC 4.0"
+    camera: "HPWREN Los Pinos (south of Pine Valley), câmera fixa oeste, Mobotix, sensor colorido"
+    resolution: "2048x1536"
+    capture_conditions:
+      illumination: "sol de tarde, contraluz parcial (olhando para oeste)"
+      sky: "parcialmente nublado (cúmulos baixos)"
+      background: "céu"
+      plume_color: "cinza escura na base, branca no topo"
+      tripod: true
+      zoom: "fixo (grande-angular ~90°)"
+      distance: "~11 km"
+    notes: "Pluma se mistura aos cúmulos no topo — caso difícil de separação fumaça x nuvem. Cabo pendurado no canto superior."
+    start_time_utc: "2020-09-05T20:45:09Z"
+    timezone: "America/Los_Angeles"
+    time_reference: "epoch UNIX no nome do arquivo (relógio do servidor HPWREN)"
+    time_uncertainty_s: 1
+    camera_lat: 32.73467
+    camera_lon: -116.57775
+    camera_elev_m: 1465
+    location_uncertainty_m: 30
+    target_lat: 32.765615
+    target_lon: -116.692705
+    target_uncertainty_m: 1000
+    camera_axis_azimuth_deg: 270
+    azimuth_uncertainty_deg: 5
+    camera_azimuth_deg: null          # visada câmera -> fonte = 287.8°
+    camera_elevation_deg: 0
+    hfov_deg: 90
+    distance_m_estimate: 11288
+    distance_uncertainty_m: 1500
+    source_px: null
+    rotate: 0
+
+  - id: valley_lp_n
+    file: data/raw/figlib/20200905_ValleyFire_lp-n-mobo-c
+    figlib_sequence: 20200905_ValleyFire_lp-n-mobo-c
+    hpwren_camera: lp-n-mobo-c
+    group: valley2020
+    role: plume
+    analyze: true
+    auto_negative_before_ignition: true
+    frame_step: 1
+    source: "HPWREN FIgLib (UC San Diego), CC BY-NC 4.0"
+    camera: "HPWREN Lyons Peak (east of Jamul), câmera fixa norte, Mobotix, sensor colorido"
+    resolution: "3072x2048"
+    capture_conditions:
+      illumination: "sol de tarde"
+      sky: "parcialmente nublado (cúmulos)"
+      background: "céu e montanhas"
+      plume_color: "cinza escura"
+      tripod: true
+      zoom: "fixo (grande-angular ~90°)"
+      distance: "~10 km"
+    notes: "Pluma na borda direita (43° do eixo): forte distorção da lente. Mancha de sujeira na lente perto da pluma (artefato)."
+    start_time_utc: "2020-09-05T20:47:01Z"
+    timezone: "America/Los_Angeles"
+    time_reference: "epoch UNIX no nome do arquivo (relógio do servidor HPWREN)"
+    time_uncertainty_s: 1
+    camera_lat: 32.70153
+    camera_lon: -116.76457
+    camera_elev_m: 1132
+    location_uncertainty_m: 30
+    target_lat: 32.765615
+    target_lon: -116.692705
+    target_uncertainty_m: 1000
+    camera_axis_azimuth_deg: 0
+    azimuth_uncertainty_deg: 5
+    camera_azimuth_deg: null          # visada câmera -> fonte = 43.3°
+    camera_elevation_deg: 0
+    hfov_deg: 90
+    distance_m_estimate: 9796
+    distance_uncertainty_m: 1500
+    source_px: null
+    rotate: 0
+
+  # ---------------------------------------------------------------------------
+  # TREINO / VALIDAÇÃO — outros incêndios, outros sítios de câmera, outras datas.
+  # Não entram na análise temporal/ERA5 (analyze: false).
+  # ---------------------------------------------------------------------------
+  - id: cranston_hp_n
+    file: data/raw/figlib/20180725_Cranston_hp-n-mobo-c
+    figlib_sequence: 20180725_Cranston_hp-n-mobo-c
+    hpwren_camera: hp-n-mobo-c
+    group: site_hp
+    role: plume
+    analyze: false
+    auto_negative_before_ignition: true
+    frame_step: 2
+    source: "HPWREN FIgLib (UC San Diego), CC BY-NC 4.0"
+    camera: "HPWREN High Point (Palomar Mountain), fixa norte, Mobotix"
+    resolution: "2048x1536"
+    capture_conditions: {illumination: "sol de meio-dia", sky: "poucas nuvens", background: "céu e serra distante", plume_color: "branca/cinza", tripod: true, distance: "dezenas de km"}
+    notes: "Cranston Fire (Riverside County). Pluma pequena e distante, cúmulos ao lado."
+    start_time_utc: "2018-07-25T18:15:25Z"
+    timezone: "America/Los_Angeles"
+    time_uncertainty_s: 1
+    camera_lat: 33.36302
+    camera_lon: -116.83622
+    location_uncertainty_m: 30
+    camera_axis_azimuth_deg: 0
+    azimuth_uncertainty_deg: 5
+    hfov_deg: 90
+
+  - id: pauma_bh_w
+    file: data/raw/figlib/20190610_Pauma_bh-w-mobo-c
+    figlib_sequence: 20190610_Pauma_bh-w-mobo-c
+    hpwren_camera: bh-w-mobo-c
+    group: site_bh
+    role: plume
+    analyze: false
+    auto_negative_before_ignition: true
+    frame_step: 2
+    source: "HPWREN FIgLib (UC San Diego), CC BY-NC 4.0"
+    camera: "HPWREN Boucher Hill (Palomar Mountain), fixa oeste, Mobotix"
+    resolution: "2048x1536"
+    capture_conditions: {illumination: "tarde, céu velado", sky: "cirros/altostratus", background: "céu e vale", plume_color: "branca", tripod: true, distance: "~5-10 km"}
+    notes: "Pauma Fire. Fumaça branca sobre céu com nuvens altas (confusão fumaça x nuvem). Antena no primeiro plano."
+    start_time_utc: "2019-06-10T19:42:16Z"
+    timezone: "America/Los_Angeles"
+    time_uncertainty_s: 1
+    camera_lat: 33.33462
+    camera_lon: -116.91938
+    location_uncertainty_m: 30
+    camera_axis_azimuth_deg: 270
+    azimuth_uncertainty_deg: 5
+    hfov_deg: 90
+
+  - id: fairview_bh_n
+    file: data/raw/figlib/20220905-FairviewFire-bh-n-mobo-c
+    figlib_sequence: 20220905-FairviewFire-bh-n-mobo-c
+    hpwren_camera: bh-n-mobo-c
+    group: site_bh
+    role: plume
+    analyze: false
+    auto_negative_before_ignition: true
+    frame_step: 2
+    source: "HPWREN FIgLib (UC San Diego), CC BY-NC 4.0"
+    camera: "HPWREN Boucher Hill (Palomar Mountain), fixa norte, Mobotix"
+    resolution: "3072x2048"
+    capture_conditions: {illumination: "tarde", sky: "limpo", background: "céu atrás da serra", plume_color: "branca (pirocúmulo)", tripod: true, distance: "dezenas de km"}
+    notes: "Fairview Fire (Hemet). Pirocúmulo que parece nuvem — caso difícil."
+    start_time_utc: "2022-09-05T22:04:09Z"
+    timezone: "America/Los_Angeles"
+    time_uncertainty_s: 1
+    camera_lat: 33.33462
+    camera_lon: -116.91938
+    location_uncertainty_m: 30
+    camera_axis_azimuth_deg: 0
+    azimuth_uncertainty_deg: 5
+    hfov_deg: 90
+
+  - id: ranch2_wilson_e
+    file: data/raw/figlib/20200813_Ranch2Fire_wilson-e-mobo-c
+    figlib_sequence: 20200813_Ranch2Fire_wilson-e-mobo-c
+    hpwren_camera: wilson-e-mobo-c
+    group: site_wilson
+    role: plume
+    analyze: false
+    auto_negative_before_ignition: true
+    frame_step: 2
+    source: "HPWREN FIgLib (UC San Diego), CC BY-NC 4.0"
+    camera: "HPWREN Mount Wilson Observatory, fixa leste, Mobotix"
+    resolution: "3072x2048"
+    capture_conditions: {illumination: "tarde", sky: "parcialmente nublado", background: "céu e montanhas", plume_color: "cinza escura", tripod: true, distance: "~15-20 km"}
+    notes: "Ranch 2 Fire (Azusa). Pluma escura compacta; domos do observatório no primeiro plano."
+    start_time_utc: "2020-08-13T21:20:52Z"
+    timezone: "America/Los_Angeles"
+    time_uncertainty_s: 1
+    camera_lat: 34.22451
+    camera_lon: -118.05867
+    location_uncertainty_m: 30
+    camera_axis_azimuth_deg: 90
+    azimuth_uncertainty_deg: 5
+    hfov_deg: 90
+
+  - id: bridge_stgo_e
+    file: data/raw/figlib/20240909_BridgeFire_stgo-e-mobo-c
+    figlib_sequence: 20240909_BridgeFire_stgo-e-mobo-c
+    hpwren_camera: stgo-e-mobo-c
+    group: site_stgo
+    role: plume
+    analyze: false
+    auto_negative_before_ignition: true
+    frame_step: 2
+    source: "HPWREN FIgLib (UC San Diego), CC BY-NC 4.0"
+    camera: "HPWREN Santiago Peak (Orange County), fixa leste, Mobotix"
+    resolution: "3072x2048"
+    capture_conditions: {illumination: "tarde, céu esbranquiçado", sky: "névoa/fumaça difusa", background: "céu", plume_color: "cinza", tripod: true, distance: "dezenas de km"}
+    notes: "Bridge Fire. Grande coluna sobre fundo enfumaçado (névoa sem fonte definida NÃO é pluma)."
+    start_time_utc: "2024-09-09T19:28:35Z"
+    timezone: "America/Los_Angeles"
+    time_uncertainty_s: 1
+    camera_lat: 33.71115
+    camera_lon: -117.5341
+    location_uncertainty_m: 30
+    camera_axis_azimuth_deg: 90
+    azimuth_uncertainty_deg: 5
+    hfov_deg: 90
+
+  - id: springs_om_n
+    file: data/raw/figlib/20200806_SpringsFire_om-n-mobo-c
+    figlib_sequence: 20200806_SpringsFire_om-n-mobo-c
+    hpwren_camera: om-n-mobo-c
+    group: site_om
+    role: plume
+    analyze: false
+    auto_negative_before_ignition: true
+    frame_step: 2
+    source: "HPWREN FIgLib (UC San Diego), CC BY-NC 4.0"
+    camera: "HPWREN Otay Mountain, fixa norte, Mobotix"
+    resolution: "3072x2048"
+    capture_conditions: {illumination: "fim de tarde, contraluz lateral", sky: "limpo com névoa baixa", background: "montanhas", plume_color: "branca, baixa", tripod: true, distance: "~15 km"}
+    notes: "Springs Fire. Fumaça baixa contra as montanhas e névoa — baixo contraste."
+    start_time_utc: "2020-08-07T00:55:35Z"
+    timezone: "America/Los_Angeles"
+    time_uncertainty_s: 1
+    camera_lat: 32.5948
+    camera_lon: -116.8447
+    location_uncertainty_m: 30
+    camera_axis_azimuth_deg: 0
+    azimuth_uncertainty_deg: 5
+    hfov_deg: 90
+
+  # ---------------------------------------------------------------------------
+  # ACRESCENTADAS em 06/12/2026: incêndios com plumas GRANDES (coluna alta,
+  # pirocúmulo, pluma deitada pelo vento), que faltavam no treino (ver relatório,
+  # seção 4). Nenhuma câmera dos sítios do teste (sm, pi, lp) nem do Fairview/bh (val).
+  # Rótulos: sugestões do assistente Pyronear conferidas e corrigidas por IA
+  # (Claude) e conferidas pelo autor em 06/12/2026 (anotacao_procedencia.yaml).
+  # ---------------------------------------------------------------------------
+  - id: bobcat_wilson_e
+    file: data/raw/figlib/20200906-BobcatFire-wilson-e-mobo-c
+    figlib_sequence: 20200906-BobcatFire-wilson-e-mobo-c
+    hpwren_camera: wilson-e-mobo-c
+    group: site_wilson
+    role: plume
+    analyze: false
+    auto_negative_before_ignition: true
+    frame_step: 2
+    source: "HPWREN FIgLib (UC San Diego), CC BY-NC 4.0"
+    camera: "HPWREN Mount Wilson Observatory, fixa leste, Mobotix"
+    resolution: "3072x2048"
+    capture_conditions: {illumination: "fim da manhã a meio-dia", sky: "parcialmente nublado (cúmulos e cirros)", background: "céu e montanhas", plume_color: "cinza, branca no topo (pirocúmulo)", tripod: true, distance: "não estimada"}
+    notes: "Bobcat Fire. Coluna vertical alta com pirocúmulo que encosta nos cúmulos; domos do observatório no primeiro plano."
+    start_time_utc: "2020-09-06T18:26:52Z"
+    timezone: "America/Los_Angeles"
+    time_uncertainty_s: 1
+    camera_lat: 34.22451
+    camera_lon: -118.05867
+    location_uncertainty_m: 30
+    camera_axis_azimuth_deg: 90
+    azimuth_uncertainty_deg: 5
+    hfov_deg: 90
+
+  - id: holy_sp_s
+    file: data/raw/figlib/20180806_Holy_sp-s-mobo-c
+    figlib_sequence: 20180806_Holy_sp-s-mobo-c
+    hpwren_camera: sp-s-mobo-c
+    group: site_stgo
+    role: plume
+    analyze: false
+    auto_negative_before_ignition: true
+    frame_step: 2
+    source: "HPWREN FIgLib (UC San Diego), CC BY-NC 4.0"
+    camera: "HPWREN Santiago Peak, fixa sul, Mobotix (identificador antigo 'sp'; hoje 'stgo' no cadastro)"
+    resolution: "3072x2048"
+    capture_conditions: {illumination: "meio-dia a início da tarde", sky: "limpo", background: "céu e montanhas", plume_color: "cinza a marrom", tripod: true, distance: "não estimada"}
+    notes: "Holy Fire. Coluna grande que se curva com o vento e ocupa boa parte do quadro; torre no primeiro plano. A legenda gravada na imagem identifica a câmera como Santiago Peak South (mesmo sítio de bridge_stgo_e)."
+    start_time_utc: "2018-08-06T19:23:30Z"
+    timezone: "America/Los_Angeles"
+    time_uncertainty_s: 1
+    camera_lat: 33.71115
+    camera_lon: -117.5341
+    location_uncertainty_m: 30
+    camera_axis_azimuth_deg: 180
+    azimuth_uncertainty_deg: 5
+    hfov_deg: 90
+
+  - id: bridge_marconi_n
+    file: data/raw/figlib/20240909_BridgeFire_marconi-n-mobo-c
+    figlib_sequence: 20240909_BridgeFire_marconi-n-mobo-c
+    hpwren_camera: marconi-n-mobo-c
+    group: site_marconi
+    role: plume
+    analyze: false
+    auto_negative_before_ignition: true
+    frame_step: 2
+    source: "HPWREN FIgLib (UC San Diego), CC BY-NC 4.0"
+    camera: "HPWREN Upper Talega (Marconi), fixa norte, Mobotix"
+    resolution: "3072x2048"
+    capture_conditions: {illumination: "início da tarde", sky: "névoa/fumaça difusa", background: "céu acima da serra", plume_color: "branca (pirocúmulo)", tripod: true, distance: "dezenas de km"}
+    notes: "Bridge Fire (mesmo incêndio de bridge_stgo_e, outra câmera e outro sítio). Pirocúmulo branco acima do horizonte, base escondida atrás da serra."
+    start_time_utc: "2024-09-09T19:42:38Z"
+    timezone: "America/Los_Angeles"
+    time_uncertainty_s: 1
+    camera_lat: 33.5191
+    camera_lon: -117.48096
+    location_uncertainty_m: 30
+    camera_axis_azimuth_deg: 0
+    azimuth_uncertainty_deg: 5
+    hfov_deg: 90
+
+  - id: palisades_69bravo_e
+    file: data/raw/figlib/20250107_PalisadesFire_69bravo-e-mobo-c
+    figlib_sequence: 20250107_PalisadesFire_69bravo-e-mobo-c
+    hpwren_camera: 69bravo-e-mobo-c
+    group: site_69bravo
+    role: plume
+    analyze: false
+    auto_negative_before_ignition: true
+    frame_step: 2
+    source: "HPWREN FIgLib (UC San Diego), CC BY-NC 4.0"
+    camera: "HPWREN LA County FD Helibase 69Bravo, fixa leste, Mobotix"
+    resolution: "3072x2048"
+    capture_conditions: {illumination: "manhã", sky: "parcialmente nublado (nuvens estratiformes)", background: "céu e serra", plume_color: "marrom a cinza", tripod: true, distance: "não estimada"}
+    notes: "Palisades Fire. Pluma baixa e longa, deitada pelo vento forte, logo abaixo de uma faixa de nuvens (confusão fumaça x nuvem). Usada na VALIDAÇÃO para ela conter plumas grandes."
+    start_time_utc: "2025-01-07T17:44:02Z"
+    timezone: "America/Los_Angeles"
+    time_uncertainty_s: 1
+    camera_lat: 34.07458
+    camera_lon: -118.62789
+    location_uncertainty_m: 30
+    camera_axis_azimuth_deg: 90
+    azimuth_uncertainty_deg: 5
+    hfov_deg: 90
